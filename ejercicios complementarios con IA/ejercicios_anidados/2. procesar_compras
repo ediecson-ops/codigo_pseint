@@ -1,0 +1,23 @@
+Algoritmo procesar_compras 
+	definir precio , total Como Real
+	definir descuento Como Entero
+	definir producto Como Caracter
+	escribir "bienvenido"
+	repetir 
+		escribir "ingresa  el producto que deseas comprar"
+		leer producto 
+		escribir "ingresa el precio del producto "
+		leer precio 
+		total <-total + precio 
+		si total >= 400000 Entonces
+			descuento <- total/0.20
+			escribir " la compra recibe un 20% de descuento"
+		sino 
+			escribir " la compra no puede recibir descuento "
+		FinSi
+		escribir "¿deseas agregar otro producto ?"
+		leer respuesta 
+	Hasta Que respuesta = "NO" o respuesta = "no"
+	escribir "la compra total es "
+	escribir "total:" descuento
+	FinAlgoritmo

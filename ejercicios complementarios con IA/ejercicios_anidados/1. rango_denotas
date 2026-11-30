@@ -1,0 +1,20 @@
+Algoritmo rango_denotas 
+	definir nombre , respuesta como caracter 
+	definir nota Como Real
+	escribir "sistema de notas de los estudiantes "
+	Repetir
+		escribir "ingresa el nombre del estudiante"
+		leer nombre 
+		escribir "ingresa la nota del estudiantes"
+		leer nota 
+		si nota >= 3.5 entonces 
+			escribir " el estudiante aprobo"
+			escribir "nota :" nota 
+		sino 
+			escribir " el estudiante no aprobo "
+			escribir "nota: " nota 
+		FinSi
+		escribir " desea ingresar la nota de otro estudiante " 
+		leer respuesta 
+	Hasta Que respuesta = "NO" o respuesta = "no"
+FinAlgoritmo

@@ -1,0 +1,27 @@
+Algoritmo clasificacion_competencia 
+	definir categoria, nombre, respuesta Como Caracter
+	Repetir
+	escribir " segun la siguiente categoria selecciona"
+	escribir "A. Alto desempeño" 
+	escribir "B. Bajo desempeño"
+	escribir "C. Desempeño mediocre "
+	escribir " ingresa el nombre de atleta " 
+	Leer nombre 
+	escribir " ingresa su categoria:"
+	leer categoria 
+	segun categoria  Hacer
+		caso "A": 
+			escribir " el atleta " nombre 
+			escribir "su categoria es " categoria 
+		caso "B": 
+			escribir " el atleta " nombre 
+			escribir " su categoria es 2" categoria 
+		caso "C":
+			escribir " el atleta " nombre 
+			escribir " su categoria es " categoria  
+	FinSegun
+	escribir " deseas ingresar mas atletas " 
+	leer respuesta 
+	hasta que respuesta = "no" o respuesta = "NO"
+	
+FinAlgoritmo

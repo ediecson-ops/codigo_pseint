@@ -1,0 +1,43 @@
+Algoritmo administrador_parqueadero 
+	definir placa , hora, tipo como entero 
+	definir precio , preciofinal Como Real
+	escribir " 1. moto "
+	escribir " 2. automovil" 
+	escribir " 3. camioneta"
+	escribir "ingresa el tipo de vehiculo"
+	leer tipo
+	escribir "ingresa la placa del vehiculo"
+	leer placa 
+	escribir " ingresa las hora q estuvo el vehiculo"
+	leer hora 
+	Segun tipo  Hacer
+		caso 1:
+			escribir "1. moto "
+			precio<- 1500 
+			preciofinal <- precio * hora 
+			escribir " precio $1500 hora "
+			escribir " vehiculo tipo : " tipo 
+			escribir " placa :" placa 
+			escribir "precio final :" preciofinal
+	    caso 2:
+			escribir " 2: automovil"
+			precio<- 2000
+			preciofinal <- precio * hora 
+			escribir " precio $2000 hora "
+			escribir "vehiculo tipo : " tipo
+			escribir " placa: " placa
+			escribir " precio final: " preciofinal
+		caso 3:
+			escribir "1. camioneta"
+			precio <- 2500
+			escribir "precio 2500 hora "
+			preciofinal <- precio * hora 
+			escribir "vehiculo tipo : " tipo
+			escribir " placa: " placa 
+			escribir " precio final: " preciofinal
+		De Otro Modo:
+			escribir " vehiculo no valido " 
+			escribir " ingrese nuevamente "
+	Fin Segun
+	
+FinAlgoritmo

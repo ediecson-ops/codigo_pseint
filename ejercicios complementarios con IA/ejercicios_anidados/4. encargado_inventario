@@ -1,0 +1,18 @@
+Algoritmo encargado_inventario
+	definir producto, respusta Como Caracter
+	definir existencias  Como Entero
+	repetir 
+		escribir "ingresa el producto "
+		leer producto 
+		escribir " ingresa las existencias actuales" 
+		leer existencias 
+		si existencias <= 50 entonces 
+			escribir " el producto necesita reposicion"
+		sino 
+			escribir " el producto no necesita reposicion "
+		FinSi
+		Escribir " desea seguir ingresando productos (si / no)"
+		leer respuesta 
+	Hasta Que respuesta = "no" o respuesta = "NO"
+	
+FinAlgoritmo

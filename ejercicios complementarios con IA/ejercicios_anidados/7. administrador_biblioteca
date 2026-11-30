@@ -1,0 +1,23 @@
+Algoritmo administrador_biblioteca 
+	definir libro , respuesta Como Caracter
+	definir disponible Como Caracter
+	repetir 
+		escribir " ingresa el nombre dell libro "
+		leer libro 
+		escribir " disponibilidad"
+		escribir " A: DISPONIBLE "
+		escribir " B: NO DISPONIBLE" 
+		LEER disponible
+		segun disponible hacer 
+			caso "A":
+				ESCRIBIR " EL LIBRO :" LIBRO 
+				ESCRIBIR " ESTA :" DISPONIBLE "DISPONIBLE"
+			CASO "B": 
+				ESCRIBIR " EL LIBRO :" LIBRO 
+				ESCRIBIR " ESTA :" DISPONIBLE "NO DISPONIBLE "
+				
+		FinSegun
+		ESCRIBIR " ¿DESEA SEGUIR INGRESANDO LIBROS ? (SI / NO )"
+		LEER RESPUESTA
+		hasta que respuesta = "no" o respuesta = "No"
+FinAlgoritmo
