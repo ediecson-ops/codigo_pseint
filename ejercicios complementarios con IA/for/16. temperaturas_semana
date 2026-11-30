@@ -1,0 +1,9 @@
+Algoritmo temperaturas_semana
+	definir temperatura como real 
+	definir i Como Entero
+	para i <- 1 hasta 7 hacer 
+		escribir " ingresa la temperatura: " 
+		leer temperatura 
+		escribir " la temperatura es " " " temperatura 
+	FinPara
+	FinAlgoritmo

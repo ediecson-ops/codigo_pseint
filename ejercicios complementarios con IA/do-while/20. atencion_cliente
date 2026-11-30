@@ -1,0 +1,16 @@
+Algoritmo atencion_cliente 
+	definir registrar , respuesta Como Caracter
+	definir cantidad Como Entero
+	escribir "bienvenido "
+	respuesta <- " "
+	cantidad <- 0
+	repetir 
+		escribir "ingresa la solicitud del cliente "
+		leer registrar 
+		escribir " ¿hay otro cliente por atender (si / no) ?"
+		leer respuesta 
+		cantidad <- cantidad + 1 
+	Hasta Que respuesta = "no" o respuesta = "NO"
+	escribir " cantidad de solicitudes registradas " cantidad 
+	
+FinAlgoritmo

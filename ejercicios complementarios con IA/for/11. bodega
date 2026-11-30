@@ -1,0 +1,12 @@
+Algoritmo bodega 
+	definir peso , promedio , pesototal Como Real
+	definir i como entero 
+	pesototal<- 0
+	para i <- 1 hasta 8 Hacer
+		escribir "ingresa el peso del paquete"
+		leer peso 
+		pesototal<- pesototal+ peso 
+		promedio <- pesototal / i 
+	FinPara
+	escribir " el peso promedio de los paquetes es : " promedio 
+FinAlgoritmo

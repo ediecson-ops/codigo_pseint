@@ -1,0 +1,15 @@
+Algoritmo torneo
+	definir punto1, punto2  Como Entero
+	definir  respuesta  Como Caracter
+	respuesta <- " "
+	repetir 
+		Escribir "escribe el resultado del equipo 1"
+		leer punto1
+		escribir " ingresa el resultado del equipo 2 " 
+		leer punto2
+		escribir "¿deseas ingresar otro marcador?"
+		leer respuesta
+	Hasta Que respuesta = "NO" O respuesta = "no"
+	escribir "el resultado del partido es: "
+	escribir "equipo 1:" " " punto1 " "  "equipo 2: " punto2
+FinAlgoritmo

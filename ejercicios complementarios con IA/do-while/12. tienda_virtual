@@ -1,0 +1,20 @@
+Algoritmo tienda_virtual
+	definir producto, respuesta , lista Como Caracter
+	definir precio , total Como Real
+	total<- 0
+	lista <- " " 
+	respuesta <-" "
+	Repetir
+		escribir "ingresa el producto al carrito"
+		leer producto
+		escribir " ingresa el valor del producto"
+		leer precio
+		lista <- lista + producto + " "
+		total <- total + precio 
+		escribir "desea agregar mas productos"
+		leer respuesta
+	Hasta Que respuesta = "no"
+	escribir " productos comprados " lista 
+	escribir " total comprado " total 
+	
+FinAlgoritmo

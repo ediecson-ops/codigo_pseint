@@ -1,0 +1,24 @@
+Algoritmo organizar_carrera
+		Definir tiempo, menorTiempo Como Real
+		Definir i, ganador Como Entero
+		
+		Para i <- 1 Hasta 10 Hacer
+			Escribir "Ingresa el tiempo del participante ", i
+			Leer tiempo
+			
+			Si i = 1 Entonces
+				menorTiempo <- tiempo
+				ganador <- i
+			FinSi
+			
+			Si tiempo < menorTiempo Entonces
+				menorTiempo <- tiempo
+				ganador <- i
+			FinSi
+		FinPara
+		
+		Escribir "El ganador es el participante: ", ganador
+		Escribir "Su tiempo fue: ", menorTiempo
+		
+FinAlgoritmo
+

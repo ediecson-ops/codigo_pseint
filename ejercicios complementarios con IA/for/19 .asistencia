@@ -1,0 +1,12 @@
+Algoritmo asistencia 
+	definir asisten, i, suma Como Entero
+	suma <- 0
+	para i<- 1 hasta 5 Hacer
+		escribir " ingresa las  asistencia "
+		leer asisten 
+		suma <- suma + asisten 
+	FinPara
+	escribir " las asistencias de estos 5 dias son " suma 
+	
+	
+FinAlgoritmo

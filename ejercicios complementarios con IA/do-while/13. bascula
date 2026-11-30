@@ -1,0 +1,10 @@
+Algoritmo bascula 
+	definir peso Como Real
+	repetir 
+		escribir " ingresa el peso  registrado por la bascula "
+		leer peso 
+	Hasta Que peso >= 40 y peso <= 64
+	escribir " el peso registrado es "
+	Escribir peso 
+	
+FinAlgoritmo

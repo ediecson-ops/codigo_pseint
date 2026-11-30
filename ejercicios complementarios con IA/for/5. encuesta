@@ -1,0 +1,35 @@
+Algoritmo encuesta
+    Definir i, respuesta Como Entero
+    Definir excelente, bueno, regular Como Entero
+	
+    excelente <- 0
+    bueno <- 0
+    regular <- 0
+	
+	
+    Para i <- 1 Hasta 50 Hacer
+        Escribir "Ingrese su respuesta (1, 2 o 3):"
+		escribir "1: excelente "
+		escribir "2: bueno"
+		Escribir "3: regular"
+        Leer respuesta
+		
+        Si respuesta = 1 Entonces
+            excelente <- excelente + 1
+        FinSi
+		
+        Si respuesta = 2 Entonces
+            bueno <- bueno + 1
+        FinSi
+		
+        Si respuesta = 3 Entonces
+            regular <- regular + 1
+        FinSi
+    FinPara
+	
+    Escribir "Personas que eligieron excelente: ", excelente
+    Escribir "Personas que eligieron bueno: ", bueno
+    Escribir "Personas que eligieron regular: ", regular
+	
+FinAlgoritmo
+

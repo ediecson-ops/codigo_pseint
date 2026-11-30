@@ -1,0 +1,12 @@
+Algoritmo aplicacion_ahorro
+	definir respuesta Como Caracter
+	definir ahorro, total  Como Real
+	repetir 
+		escribir "ingresa el monto a ahorrar"
+		leer ahorro
+		total <- total + ahorro
+		escribir "¿deseas ingresar otro monto (si/no)?"
+		leer respuesta 
+		Hasta Que respuesta = "no" o respuesta = "No"
+	escribir " el monto a ahorrar es " total 
+FinAlgoritmo

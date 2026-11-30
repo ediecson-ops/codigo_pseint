@@ -1,0 +1,13 @@
+Algoritmo biblioteca
+	Definir libro, respuesta, lista Como Caracter
+	Escribir "bienvenido"
+	respuesta <- " "
+	repetir 
+		Escribir "ingresa  el nombre del libro a registrar "
+		leer libro
+		lista <- lista + libro
+		escribir "¿deseas ingresar otro libro ? (si/no)"
+		leer respuesta 
+	Hasta Que respuesta = "NO" o respuesta = "no"
+	escribir "libros registrados " lista " "
+	FinAlgoritmo

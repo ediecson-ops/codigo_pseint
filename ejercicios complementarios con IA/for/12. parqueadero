@@ -1,0 +1,11 @@
+Algoritmo parqueadero 
+	definir  hora , placa , i , ingresos  como entero
+	para i<- 1 hasta 5 Hacer
+		escribir " ingresa la placa del vehiculo" 
+		leer placa 
+		escribir " ingresa la hora de ingreso del vehiculo " 
+		leer hora
+		escribir " placa vehiculo" placa 
+		escribir " hora de ingreso " hora 
+	FinPara
+	FinAlgoritmo

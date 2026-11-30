@@ -1,0 +1,11 @@
+Algoritmo consumo_aguaapartamentos
+	Definir consumo, total  Como Real
+	definir i Como Entero
+	total <- 0
+	para i<- 1 hasta 12 Hacer
+		escribir "ingresa el consumo de agua del mes del apartamento"
+		leer consumo 
+		total <- total + consumo  
+	FinPara
+	escribir " el consumo total de agua del edificio es:" total
+FinAlgoritmo

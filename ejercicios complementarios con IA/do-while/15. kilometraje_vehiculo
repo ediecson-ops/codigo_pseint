@@ -1,0 +1,8 @@
+Algoritmo kilometraje_vehiculo
+	definir kilome Como Entero
+	Repetir
+		Escribir "ingresa los kilometros registrados "
+		leer kilome
+	Hasta Que kilome > 0
+	
+FinAlgoritmo

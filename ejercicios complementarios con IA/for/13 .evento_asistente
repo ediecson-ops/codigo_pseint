@@ -1,0 +1,18 @@
+Algoritmo evento_asistente 
+	definir nombre , lista  como caracter 
+	definir edad , i Como Entero
+	lista <- " "
+	para i<- 1 hasta 40 Hacer
+		escribir " nombre del invitado "
+		leer nombre 
+		escribir " edad del invitado " 
+		leer edad 
+		si edad >= 18 Entonces
+			lista <- lista + nombre + " "
+			escribir "el invitado es mayor de edad :"
+			escribir nombre 
+			FinSi
+	FinPara
+	escribir " lista de invitados mayores de edad " 
+	escribir lista 
+FinAlgoritmo

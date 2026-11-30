@@ -1,0 +1,15 @@
+Algoritmo  Contar_Numeros_Pares
+	
+    Definir i, nume, contador Como Entero
+	contador <- 0
+	
+    Para i <- 1 Hasta 25 Hacer
+    Escribir "Ingrese un numero para el estudiante ", i
+        Leer nume
+		Si nume MOD 2 = 0 Entonces
+			
+            contador <- contador + 1
+			FinSi
+		FinPara
+Escribir "La cantidad de numeros pares ingresados es: ", contador
+FinAlgoritmo

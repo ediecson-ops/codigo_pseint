@@ -1,0 +1,12 @@
+Algoritmo ventas_semana 
+	definir venta,suma Como real
+	definir i Como Entero
+	suma <- 0
+	para i <- 1 hasta 7 Hacer
+		escribir " escriba la venta del dia "
+		leer venta
+		suma <- suma + venta 
+	FinPara
+	escribir " la venta total de la semana es :"
+	escribir suma 
+	FinAlgoritmo

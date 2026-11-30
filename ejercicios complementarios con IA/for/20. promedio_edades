@@ -1,0 +1,15 @@
+Algoritmo promedio_edades
+    Definir edad, i Como Entero
+    Definir suma, promedio Como Real
+	suma <- 0
+	Para i <- 1 Hasta 5 Hacer
+        Escribir "Ingresa la edad del participante ", i
+        Leer edad
+		
+        suma <- suma + edad
+    FinPara
+	promedio <- suma / 5
+	Escribir "La suma de las edades es: ", suma
+    Escribir "La edad promedio es: ", promedio
+	
+FinAlgoritmo

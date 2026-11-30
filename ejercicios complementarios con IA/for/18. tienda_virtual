@@ -1,0 +1,15 @@
+Algoritmo tienda_virtual 
+	definir nombre como caracter 
+	definir i Como Entero
+	definir precio , total como real
+	total<- 0
+	para i<- 1 hasta 5 Hacer
+		escribir " ingresa el nombre del producto"
+		leer nombre
+		escribir " ingresa el precio del producto"
+		leer precio 
+		total <- total + precio 
+	FinPara
+	escribir " el total pagado es " total
+	
+FinAlgoritmo

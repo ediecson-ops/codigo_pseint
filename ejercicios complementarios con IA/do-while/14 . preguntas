@@ -1,0 +1,11 @@
+Algoritmo preguntas 
+	definir respuesta Como entero
+	
+	repetir 
+		escribir " cuanto es  9 por 9 "
+		leer respuesta 
+		
+	Hasta Que respuesta = 81
+	escribir respuesta 
+	escribir " felicidades "
+FinAlgoritmo

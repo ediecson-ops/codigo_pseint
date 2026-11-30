@@ -1,0 +1,15 @@
+Algoritmo bliblioteca 
+	definir libro, sinopsis , autor, lista  como caracter 
+	definir i como entero 
+	para i <- 1 hasta 20 Hacer
+		escribir "ingresa el nombre del libro "
+		leer libro
+		escribir " ingresa la sinopsis del libro "
+		leer sinopsis 
+		escribir " ingresa el autor del libro "
+		leer autor
+		lista <- lista +"libro:"+" " + libro +"sinopsis:"+" "+ sinopsis +"autor: "+" " + autor
+	FinPara
+	escribir " los datos registrados de los libros "
+	escribir lista 
+FinAlgoritmo

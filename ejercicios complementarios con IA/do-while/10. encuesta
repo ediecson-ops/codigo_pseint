@@ -1,0 +1,14 @@
+Algoritmo encuesta 
+	definir ingresar, respuesta Como Caracter
+	escribir "gracias por participar en la encuesta "
+	Repetir
+		escribir "registra la respuesta de la encuesta "
+		leer ingresar 
+		respuesta <- "no"
+		escribir "deseas seguir registrando respuestas "
+		leer respuesta 
+		
+	Hasta Que respuesta = "no"
+	
+	
+FinAlgoritmo

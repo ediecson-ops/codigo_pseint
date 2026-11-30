@@ -1,0 +1,14 @@
+Algoritmo cajero 
+	definir producto Como Caracter
+	definir precio, total Como Real
+	definir i Como Entero
+	total <- 0
+	para i<- 1 hasta 10 hacer 
+		escribir "ingresa el producto que deseas comprar:"
+		leer producto
+		escribir "ingresa el precio del producto:" 
+		leer precio 
+		total <- total + precio 
+	FinPara
+	escribir " el total vendido es :" " " total 
+FinAlgoritmo

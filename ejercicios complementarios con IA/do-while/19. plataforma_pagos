@@ -1,0 +1,12 @@
+Algoritmo plataforma_pagos
+	definir saldo , pago  Como Entero
+	escribir " bienvenidos"
+	saldo <- 100000
+	Repetir
+		escribir "ingresa el la cantidad que deseas pagar "
+		leer pago
+		saldo <- saldo - pago
+		escribir "el saldo disponible es:" saldo
+	Hasta Que saldo <= 0
+	escribir " gracias por preferirnos"
+FinAlgoritmo

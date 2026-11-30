@@ -1,0 +1,14 @@
+Algoritmo auxiliar_inventario
+	definir i, unidades, total Como Entero
+	definir producto Como Caracter
+	escribir "inventario"
+	total<- 0
+	para i<- 1 hasta 15 Hacer
+		escribir " ingresa el nombre del producto" 
+		leer producto
+		escribir "ingresa la cantidad de unidades del producto"
+		leer unidades 
+		total<-total + unidades 
+	FinPara
+	escribir "el total almacenado es: "  total 
+FinAlgoritmo

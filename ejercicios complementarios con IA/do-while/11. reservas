@@ -1,0 +1,18 @@
+Algoritmo reservas 
+	definir dia, mes , año Como Entero
+	Repetir
+		
+        Escribir "Ingrese el dia:"
+        Leer dia
+		
+        Escribir "Ingrese el mes:"
+        Leer mes
+		
+        Escribir "Ingrese el anio:"
+        Leer anio
+		
+    Hasta Que dia >= 1 Y dia <= 31 Y mes >= 1 Y mes <= 12 Y anio > 0
+	
+    Escribir "Fecha aceptada: ", dia, "/", mes, "/", anio
+	
+FinAlgoritmo
