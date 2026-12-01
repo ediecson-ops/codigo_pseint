@@ -1,0 +1,38 @@
+Algoritmo  Control_MantenimientoEquipos
+	Definir cantidadEquipos, cantidadMediciones Como Entero
+    Definir equipo, medicion Como Entero
+    Definir totalAlertas Como Entero
+    Definir valor, minimo, maximo Como Real
+	totalAlertas <- 0
+	Escribir "CONTROL DE MANTENIMIENTO"
+    Escribir "Ingrese la cantidad de equipos:"
+    Leer cantidadEquipos
+	Escribir "Ingrese la cantidad de mediciones por equipo:"
+    Leer cantidadMediciones
+	Para equipo <- 1 Hasta cantidadEquipos Hacer
+        Escribir "REVISANDO EQUIPO ", equipo
+		Para medicion <- 1 Hasta cantidadMediciones Hacer
+			Escribir "Medicion numero: ", medicion
+			Escribir "Ingrese el valor medido:"
+            Leer valor
+			Escribir "Ingrese el valor minimo permitido:"
+            Leer minimo
+			Escribir "Ingrese el valor maximo permitido:"
+            Leer maximo
+			Si valor < minimo O valor > maximo Entonces
+				
+                Escribir "ALERTA: MEDICION FUERA DE RANGO"
+				
+                totalAlertas <- totalAlertas + 1
+				SiNo
+				Escribir "MEDICION NORMAL"
+				FinSi
+			FinPara
+		FinPara
+    Escribir "Total de equipos revisados: ", cantidadEquipos
+    Escribir "Total de mediciones realizadas: ", cantidadEquipos * cantidadMediciones
+    Escribir "Total de alertas detectadas: ", totalAlertas
+	
+FinAlgoritmo
+
+

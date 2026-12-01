@@ -1,0 +1,37 @@
+
+Algoritmo Tienda_Virtual
+	Definir clientes, productos, i, j, cantidad Como Entero
+    Definir nombre, producto Como Caracter
+    Definir precio, subtotal,factura , total Como Real
+   
+	total <- 0
+	Escribir "Cuantos clientes desea atender?"
+    Leer clientes
+    Para i <- 1 Hasta clientes Hacer
+		Escribir "Ingrese el nombre del cliente"
+        Leer nombre
+		Escribir "Cuantos productos desea comprar?"
+        Leer productos
+		factura <- 0
+		Para j <- 1 Hasta productos Hacer
+			Escribir "Ingrese el nombre del producto"
+            Leer producto
+			Escribir "Ingrese el precio del producto"
+            Leer precio
+			Escribir "Ingrese la cantidad"
+            Leer cantidad
+			subtotal <- precio * cantidad
+			factura <- factura + subtotal
+			Escribir "Producto: ", producto
+            Escribir "Subtotal: $", subtotal
+			FinPara
+        Escribir "FACTURA INDIVIDUAL"
+        Escribir "Cliente: ", nombre
+        Escribir "Total a pagar: $", factura
+		total <- total + factura
+		FinPara
+	Escribir "TOTAL GENERAL DE VENTAS"
+    Escribir "$", total
+	
+FinAlgoritmo
+

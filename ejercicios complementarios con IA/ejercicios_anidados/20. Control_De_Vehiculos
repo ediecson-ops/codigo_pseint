@@ -1,0 +1,28 @@
+Algoritmo Control_De_Vehiculos
+	Definir vehiculos, paradas Como Entero
+    Definir i, j Como Entero
+    Definir capacidad, pasajeros, total Como Entero
+	Escribir "Ingrese la cantidad de vehiculos:"
+    Leer vehiculos
+	Para i <- 1 Hasta vehiculos Hacer
+		Escribir "Ingrese la capacidad del vehiculo:"
+        Leer capacidad
+		Escribir "Ingrese la cantidad de paradas:"
+        Leer paradas
+		total <- 0
+		Para j <- 1 Hasta paradas Hacer
+			Escribir "Ingrese los pasajeros de la parada:"
+            Leer pasajeros
+			Si total + pasajeros <= capacidad Entonces
+				total <- total + pasajeros
+				Escribir "Pasajeros aceptados"
+				SiNo
+				Escribir "ALERTA: Capacidad superada"
+				FinSi
+			FinPara
+		Escribir "Total de pasajeros: ", total
+        Escribir "Espacios disponibles: ", capacidad - total
+		FinPara
+	
+FinAlgoritmo
+
