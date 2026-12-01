@@ -1,0 +1,46 @@
+
+Algoritmo Mensajeria
+	Definir paquetes, i Como Entero
+    Definir peso, tarifa, total Como Real
+    Definir destino Como Caracter
+	total <- 0
+	Escribir "Cuantos paquetes desea registrar?"
+    Leer paquetes
+	Para i <- 1 Hasta paquetes Hacer
+		Escribir "Registro del paquete ", i
+		Repetir
+            Escribir "Ingrese el peso del paquete en kg"
+            Leer peso
+			
+            Si peso <= 0 Entonces
+                Escribir "Error: el peso debe ser mayor que cero"
+            FinSi
+		Hasta Que peso > 0
+		Escribir "Seleccione el destino"
+        Escribir "A. Nacional"
+        Escribir "B. Internacional"
+        Leer destino
+		Segun destino Hacer
+			"A":
+                Si peso <= 5 Entonces
+                    tarifa <- 10000
+                SiNo
+                    tarifa <- 20000
+                FinSi
+				"B":
+                Si peso <= 5 Entonces
+                    tarifa <- 30000
+                SiNo
+                    tarifa <- 50000
+                FinSi
+				De Otro Modo:
+                Escribir "Destino incorrecto"
+                tarifa <- 0
+				FinSegun
+		Si tarifa > 0 Entonces
+            Escribir "Tarifa del paquete: $", tarifa
+            total <- total + tarifa
+        FinSi
+		FinPara
+    Escribir "TOTAL DE LOS ENVIOS: $", total
+	FinAlgoritmo

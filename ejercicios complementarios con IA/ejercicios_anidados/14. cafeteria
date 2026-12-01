@@ -1,0 +1,41 @@
+Algoritmo cafeteria
+	definir producto, lista, respuesta  Como Caracter
+	definir precio , total Como Real
+	repetir 
+		escribir " segun el siguiente menu selecciona tu pedido" 
+		escribir " A. CAPUCHINO"
+		Escribir " B. CAFE NEGRO"
+		Escribir " C. EXPRESSO AMERICANO"
+		LEER producto
+		total <- 0
+		lista <- " "
+		Segun producto  Hacer
+			"A":
+				Escribir "capuchino"
+				escribir "ingresa el precio"
+				leer precio 
+				total <- total + precio 
+				lista <- lista + "capuchino"
+			"B":
+				Escribir "cafe negro"
+				Escribir "ingresa el precio"
+				leer precio 
+				total <- total + precio 
+				lista <- lista + "cafe negro"
+				
+			"C":
+				escribir "expresso americano"
+				escribir "ingresa el precio" 
+				leer precio
+				total <- total + precio 
+				lista <- lista + "expresso americano" 
+			De Otro Modo:
+				escribir " error seleccion erronea "
+				escribir " vuelve a intentarlo"
+		Fin Segun
+		escribir " deseas agregar otro producto (si / no) "
+		leer respuesta 
+	
+	Hasta Que respuesta = "NO" o respuesta = "no"
+	escribir "compra total" total 
+	FinAlgoritmo

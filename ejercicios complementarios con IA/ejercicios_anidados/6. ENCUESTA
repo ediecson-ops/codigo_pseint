@@ -1,0 +1,17 @@
+Algoritmo ENCUESTA 
+	definir respuesta,respuesta2 Como Caracter
+	definir contador Como Entero
+	contador <- 0
+	repetir 
+		escribir " ingresa la respuestas de la encuesta (v/f)"
+		leer respuesta 
+		si respuesta = "V" o respuesta = "f" Entonces
+			contador <- contador + 1
+				escribir "error respuesta no registra "
+			FinSi
+		escribir "deseas seguir registrando respuestas (si /no)" 
+		leer respuesta2
+	Hasta Que respuesta2 = "no" o respuesta2 = " No"
+	escribir "total de respuestas registradas " contador 
+	
+FinAlgoritmo

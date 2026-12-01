@@ -1,0 +1,26 @@
+
+algoritmo Plataforma_Pagos
+	Definir saldo, pagos Como Real
+    Definir i, cantidad Como Entero
+	saldo <- 500000
+	Escribir "Bienvenido a la plataforma de pagos"
+    Escribir "Saldo disponible: ", saldo
+	Escribir "¿Cuantas transacciones desea realizar?"
+    Leer cantidad
+    Para i <- 1 Hasta cantidad Hacer
+		Escribir "Transaccion numero: ", i
+        Escribir "Ingrese la cantidad que desea transferir:"
+        Leer pagos
+		Si pagos <= saldo Y pagos > 0 Entonces
+			saldo <- saldo - pagos
+			Escribir "Transaccion aceptada"
+            Escribir "Nuevo saldo disponible: ", saldo
+			SiNo
+			Escribir "Transaccion rechazada"
+            Escribir "Saldo insuficiente o monto invalido"
+			FinSi
+		FinPara
+    Escribir "Saldo final: ", saldo
+	FinAlgoritmo
+
+

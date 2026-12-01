@@ -1,0 +1,52 @@
+
+algoritmo  Registro_Productos
+	Definir cantidad, i, categoria Como Entero
+    Definir nombre Como Caracter
+    Definir precio, descuento, precioFinal Como Real
+    Definir porcentaje Como Real
+	Escribir "REGISTRO DE PRODUCTOS"
+    Escribir "Ingrese la cantidad de productos:"
+    Leer cantidad
+	Para i <- 1 Hasta cantidad Hacer
+		Escribir "----------------------------"
+        Escribir "PRODUCTO NUMERO: ", i
+		Escribir "Ingrese el nombre del producto:"
+        Leer nombre
+		Escribir "Seleccione la categoria:"
+        Escribir "1. Alimentos"
+        Escribir "2. Aseo"
+        Escribir "3. Electronica"
+        Escribir "4. Ropa"
+        Leer categoria
+		Escribir "Ingrese el precio del producto:"
+        Leer precio
+		Segun categoria Hacer
+			
+            1:
+                porcentaje <- 5
+				
+            2:
+                porcentaje <- 10
+				
+            3:
+                porcentaje <- 15
+				
+            4:
+                porcentaje <- 20
+				
+            De Otro Modo:
+                porcentaje <- 0
+                Escribir "Categoria no valida"
+				
+        FinSegun
+		descuento <- precio * porcentaje / 100
+		precioFinal <- precio - descuento
+		Escribir "Nombre: ", nombre
+        Escribir "Precio original: ", precio
+        Escribir "Descuento: ", descuento
+        Escribir "Precio final: ", precioFinal
+		FinPara
+	Escribir "REGISTRO FINALIZADO"
+FinAlgoritmo
+
+

@@ -1,0 +1,33 @@
+
+Proceso Administrador_Habitaciones
+	Definir cantidad, i Como Entero
+    Definir entrada, salida Como Entero
+    Definir entradaExistente, salidaExistente Como Entero
+    Definir disponible Como Logico
+	entradaExistente <- 10
+    salidaExistente <- 15
+    Escribir "BIENVENIDO AL SISTEMA DE RESERVAS"
+    Escribir "Ingrese la cantidad de reservas a revisar:"
+    Leer cantidad
+	Para i <- 1 Hasta cantidad Hacer
+        Escribir "RESERVA NUMERO: ", i
+		Escribir "Ingrese el dia de entrada:"
+        Leer entrada
+		Escribir "Ingrese el dia de salida:"
+        Leer salida
+		Si entrada >= salida Entonces
+			Escribir "Error: las fechas no son validas"
+			SiNo
+			Si entrada < salidaExistente Y salida > entradaExistente Entonces
+				disponible <- Falso
+                Escribir "Habitacion NO disponible"
+				SiNo
+				disponible <- Verdadero
+                Escribir "Habitacion disponible"
+                Escribir "Reserva aceptada"
+				FinSi
+			FinSi
+		FinPara
+	Escribir "REVISION DE RESERVAS FINALIZADA"
+	finProceso
+

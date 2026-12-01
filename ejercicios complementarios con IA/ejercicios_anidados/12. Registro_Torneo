@@ -1,0 +1,40 @@
+
+Proceso Registro_Torneo
+	
+    Definir equipo1, equipo2 Como Caracter
+    Definir marcador1, marcador2 Como Entero
+    Definir cantidad, i Como Entero
+	
+    Escribir "BIENVENIDO AL SISTEMA DEL TORNEO"
+    Escribir "Ingrese la cantidad de partidos:"
+    Leer cantidad
+	
+    Para i <- 1 Hasta cantidad Hacer
+		Escribir "-----------------------------"
+        Escribir "PARTIDO NUMERO: ", i
+		Escribir "Ingrese el nombre del primer equipo:"
+        Leer equipo1
+		Escribir "Ingrese el nombre del segundo equipo:"
+        Leer equipo2
+		Escribir "Ingrese el marcador de ", equipo1
+        Leer marcador1
+		Escribir "Ingrese el marcador de ", equipo2
+        Leer marcador2
+		Si marcador1 < 0 O marcador2 < 0 Entonces
+			
+            Escribir "Error: los marcadores no pueden ser negativos"
+			SiNo
+			Si marcador1 > marcador2 Entonces
+				Escribir "Ganador: ", equipo1
+				SiNo
+				Si marcador2 > marcador1 Entonces
+					Escribir "Ganador: ", equipo2
+					SiNo
+					Escribir "El partido termino en empate"
+					FinSi
+				FinSi
+			FinSi
+		FinPara
+  Escribir "REGISTRO DE PARTIDOS FINALIZADO"
+FinProceso
+

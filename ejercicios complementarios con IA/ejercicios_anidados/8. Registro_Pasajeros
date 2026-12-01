@@ -1,0 +1,23 @@
+
+Algoritmo  Registro_Pasajeros
+	
+    Definir cantidad, i, edad Como Entero
+    Escribir "REGISTRO DE PASAJEROS"
+    Escribir "Ingrese la cantidad de pasajeros:"
+    Leer cantidad
+	Para i <- 1 Hasta cantidad Hacer
+		Escribir "------------------------"
+        Escribir "Pasajero numero: ", i
+	    Escribir "Ingrese la edad del pasajero:"
+        Leer edad
+		Si edad < 5 O edad > 70 Entonces
+			Escribir "Tiene derecho a TARIFA ESPECIAL"
+			SiNo
+			Escribir "Tiene TARIFA NORMAL"
+			FinSi
+		FinPara
+	Escribir "Registro de pasajeros finalizado."
+	
+Fin Algoritmo
+
+
