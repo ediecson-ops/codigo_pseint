@@ -1,0 +1,34 @@
+Funcion dia <- ingresar_dia
+    Definir dia Como Entero
+    Escribir "Ingrese el dia:"
+    Leer dia
+FinFuncion
+Funcion mes <- ingresar_mes
+    Definir mes Como Entero
+    Escribir "Ingrese el mes:"
+    Leer mes
+FinFuncion
+Funcion anio <- ingresar_anio
+    Definir anio Como Entero
+    Escribir "Ingrese el anio:"
+    Leer anio
+FinFuncion
+Funcion registrar_respuesta
+    Definir dia, mes, anio Como Entero
+	Repetir
+        dia <- ingresar_dia()
+        mes <- ingresar_mes()
+        anio <- ingresar_anio()
+		
+        Si dia < 1 O dia > 31 O mes < 1 O mes > 12 O anio <= 0 Entonces
+            Escribir "Fecha invalida. Intente nuevamente."
+        FinSi
+		Hasta Que dia >= 1 Y dia <= 31 Y mes >= 1 Y mes <= 12 Y anio > 0
+	mostrar_resumen(dia, mes, anio)
+FinFuncion
+Funcion mostrar_resumen(dia, mes, anio)
+    Escribir "Fecha aceptada: ", dia, "/", mes, "/", anio
+FinFuncion
+Algoritmo reservas
+    registrar_respuesta()
+FinAlgoritmo

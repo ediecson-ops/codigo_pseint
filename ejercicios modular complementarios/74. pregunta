@@ -1,0 +1,23 @@
+Funcion respuesta <- ingresar_respuesta
+	definir respuesta  Como entero
+	escribir " cuanto es  9 por 9 "
+	leer respuesta 
+FinFuncion
+Funcion bucle <- registrar_respuesta
+	definir respuesta como entero
+	repetir 
+		escribir " cuanto es  9 por 9 "
+		leer respuesta 
+		
+	Hasta Que respuesta = 81
+	bucle <- respuesta
+FinFuncion
+Funcion mostrar_resumen(respuesta)
+	escribir respuesta 
+	escribir " felicidades "
+FinFuncion
+Algoritmo bascula
+    Definir buclefin Como real
+	buclefin <- registrar_respuesta()
+    mostrar_resumen(buclefin)
+FinAlgoritmo

@@ -1,0 +1,26 @@
+Funcion libro <- ingresar_libro
+	definir libro Como caracter
+	Escribir "ingresa  el nombre del libro a registrar "
+	leer libro
+FinFuncion
+Funcion bucle <- registrar_libro
+	Definir libro, respuesta, lista Como Caracter
+	Escribir "bienvenido"
+	lista <- ""
+	repetir 
+		libro <- ingresar_libro()
+		lista <- lista + libro + ", "
+		escribir "¿deseas ingresar otro libro ? (si/no)"
+		leer respuesta 
+	Hasta Que respuesta = "NO" o respuesta = "no"
+	bucle <- lista
+FinFuncion
+Funcion mostrar_resumen(lista)
+	escribir "libros registrados " lista " "
+FinFuncion
+Algoritmo biblioteca
+    Definir buclefin Como caracter
+	buclefin <- registrar_libro()
+    mostrar_resumen(buclefin)
+FinAlgoritmo
+

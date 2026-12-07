@@ -1,0 +1,22 @@
+Funcion canti <- ingresar_cantidad
+	definir canti Como Entero
+	escribir "ingrese la cantidad de productos: "
+	Leer canti
+FinFuncion
+Funcion bucle <- registrar_respuesta(canti) 
+	mientras canti < 0 Hacer
+		escribir  "cantidad de no validad. "
+		escribir " ingrese una cantidad no negativa "
+		leer canti
+	FinMientras
+	bucle <- canti
+FinFuncion
+Funcion mostrar_resumen(canti)
+	escribir "cantidad registrada correctamente : " canti
+FinFuncion
+Algoritmo  cantidad_inventario
+    Definir buclefin, cantifin Como Entero
+	cantifin<- ingresar_cantidad()
+	buclefin <- registrar_respuesta(cantifin)
+    mostrar_resumen(buclefin)
+FinAlgoritmo

@@ -1,0 +1,27 @@
+Funcion cantidad <- ingresar_cantidad
+	definir cantidad Como Entero
+	escribir " ingrese la cantidad de productos recibidos:"
+	leer cantidad
+FinFuncion
+Funcion bucle <- registrar_respuesta 
+definir total Como Entero
+definir respuesta Como Caracter
+total <- 0
+respuesta <- "si"
+mientras respuesta = "si" hacer
+	cantidad <- ingresar_cantidad
+	total <- total + cantidad
+	escribir "¿desea registrar otra entrada? (si/no)"
+	leer respuesta 
+FinMientras
+bucle <- total
+FinFuncion
+Funcion mostrar_resumen(total)
+	escribir "la cantidad total recibida es : " total
+FinFuncion
+Algoritmo registro_inventario
+    Definir buclefin Como Entero
+	buclefin <- registrar_respuesta()
+    mostrar_resumen(buclefin)
+FinAlgoritmo
+

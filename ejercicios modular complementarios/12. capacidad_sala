@@ -1,0 +1,42 @@
+Funcion asistentes <- ingresar_asistentes
+	definir asistentes   Como entero  
+	escribir " ingresa el numero de asistentes "
+	leer asistentes
+FinFuncion
+funcion capacidad <- ingresar_capacidad
+	Escribir "ingrese la capacidad de la sala "
+	leer capacidad
+FinFuncion
+funcion condicion <-seguir_condicion(asistentes, capacidad)
+	definir condicion Como Logico
+	Si asistentes <= capacidad Entonces
+		Escribir "La sala tiene capacidad suficiente."
+		condicion <- Verdadero
+	SiNo
+		Escribir "La sala no tiene capacidad suficiente."
+		condicion <- Falso
+	FinSi
+FinFuncion
+funcion mensaje <- crear_mensaje( condicion) 
+	definir mensaje Como Caracter
+	si condicion = Verdadero entonces 
+		mensaje <- " capacidad suficiente en la sala "
+	sino 
+		mensaje <- " poca capacidad en la sala  "
+	FinSi
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje 
+FinFuncion
+Algoritmo capacidad_sala
+	definir asistenfi, capacidadfi Como entero
+	definir mensa Como Caracter
+	definir aplicondi Como Logico
+	asistenfi<- ingresar_asistentes()
+	capacidafi <- ingresar_capacidad()
+	aplicondi<- seguir_condicion(asistenfi,capacidadfi)
+	mensa <- crear_mensaje(aplicondi)
+	mostrar_mensaje(mensa)
+FinAlgoritmo
+
+

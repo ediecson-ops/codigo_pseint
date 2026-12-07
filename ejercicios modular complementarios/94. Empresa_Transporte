@@ -1,0 +1,22 @@
+Funcion distancia <- leer_distancia(i)
+    Definir distancia Como Real
+	Escribir "Ingresa la distancia recorrida por el vehiculo ", i
+    Leer distancia
+FinFuncion
+Funcion lista <- procesar_distancias
+	Definir i Como Entero
+    Definir distancia, lista Como Real
+	lista <- 0
+	Para i <- 1 Hasta 12 Hacer
+		distancia <- leer_distancia(i)
+	    lista <- lista + distancia
+	FinPara
+FinFuncion
+Funcion mostrar_resultado(lista)
+	Escribir "La distancia total recorrida por los vehiculos es: ", lista
+FinFuncion
+Algoritmo Empresa_Transporte
+	Definir resultado Como Real
+	resultado <- procesar_distancias
+	mostrar_resultado(resultado)
+FinAlgoritmo

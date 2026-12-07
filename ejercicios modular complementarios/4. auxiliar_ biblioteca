@@ -1,0 +1,30 @@
+Funcion libro <- ingresar_libro
+	definir libro Como caracter
+	escribir " ingresa el libro que deseas en prestamo"
+	leer libro
+FinFuncion
+Funcion disponible <-ingresar_disponible
+	definir disponible Como Logico
+	escribir "ingrese disponibilidad (1 = si o 0 = no)"
+	leer disponible
+FinFuncion
+funcion condicion <-seguir_condicion(libro,disponible)
+	definir condicion Como Logico
+	si disponible = Verdadero Entonces
+		Escribir  "el libro  " libro " " "esta disponible"
+		Escribir "prestamo comfirmado"
+		condicion <- verdadero
+	SiNo
+		Escribir "el libro  " libro " " "no se encuentran disponible "
+		escribir "prestamo rechazado "
+		condicion <- Falso
+	FinSi
+	FinFuncion
+Algoritmo auxiliar_biblioteca
+	definir libro2 Como caracter
+	definir disponible2 Como Logico
+	definir aplicondi Como Logico
+	libro2<- ingresar_libro()
+	disponible2 <- ingresar_disponible()
+	aplicondi<- seguir_condicion(libro2,disponible2)
+	FinAlgoritmo

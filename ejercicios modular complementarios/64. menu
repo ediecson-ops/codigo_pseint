@@ -1,0 +1,24 @@
+Funcion opci <- ingresar_opcion
+	Escribir  " MENU "
+	Escribir "1. consultar con asesor"
+	escribir "2. conocer servicios"
+	escribir "3. salir"
+	leer opci
+FinFuncion
+Funcion bucle <- registrar_nota
+	Repetir
+		opci <- ingresar_opcion
+		si opci < 1 o opci > 3 Entonces
+			escribir "opcion invalidad intentalo de nuevo"
+		FinSi
+	Hasta Que opci >= 1 o opci <= 3
+	bucle <- opci
+FinFuncion
+Funcion mostrar_resumen(opci)
+	escribir "opcion valida seleccionada " opci
+FinFuncion
+Algoritmo menu
+    Definir buclefin Como Entero
+	buclefin <- registrar_nota()
+    mostrar_resumen(buclefin)
+FinAlgoritmo

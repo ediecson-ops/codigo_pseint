@@ -1,0 +1,23 @@
+Funcion nombre <- ingresar_nombre
+	definir nombre Como Caracter
+	escribir "ingrese el nombre "
+	leer nombre
+FinFuncion
+Funcion bucle <- registrar_respuesta 
+	definir respuesta,nombre Como Caracter
+	repetir 
+		nombre <- ingresar_nombre
+		escribir " nombre del participante: " nombre 
+		escribir "deseas agregar otro participante si / no "
+		leer respuesta 
+	Hasta Que  respuesta = "NO" o respuesta = "no"
+FinFuncion
+Funcion mostrar_resumen(bucle)
+	escribir "fin del registro"
+FinFuncion
+Algoritmo  registro_partipantes
+    Definir buclefin Como caracter
+	buclefin <- registrar_respuesta()
+    mostrar_resumen(buclefin)
+FinAlgoritmo
+

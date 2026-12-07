@@ -1,0 +1,36 @@
+
+Funcion valores <- ingresar_valores
+    Definir valores Como Entero
+	Escribir "Ingresa los valores de control por favor:"
+    Leer valores
+FinFuncion
+Funcion bucle <- registrar_bucle
+    Definir valores Como Entero
+    Definir respuesta Como Caracter
+    Definir estables, alertas Como Entero
+	respuesta <- "si"
+    estables <- 0
+    alertas <- 0
+	Escribir "Bienvenido"
+	Mientras respuesta = "si" Hacer
+		valores <- ingresar_valores()
+		Si valores >= 18 Y valores <= 30 Entonces
+			Escribir "Los valores de la maquina estan estables"
+            estables <- estables + 1
+			SiNo
+			Escribir "ALERTA: valores fuera de rango"
+            alertas <- alertas + 1
+			FinSi
+		Escribir "¿Deseas ingresar otro valor de control? (si/no)"
+        Leer respuesta
+		FinMientras
+	bucle <- estables
+FinFuncion
+Funcion mostrar_resumen(estables)
+    Escribir "Total de valores estables: ", estables
+FinFuncion
+Algoritmo valores_decontrolmaquina
+	Definir buclefin Como Entero
+	buclefin <- registrar_bucle()
+	mostrar_resumen(buclefin)
+	FinAlgoritmo

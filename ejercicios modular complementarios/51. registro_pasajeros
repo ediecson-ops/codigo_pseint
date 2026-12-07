@@ -1,0 +1,29 @@
+Funcion  saludo <- ingresar_salud
+	definir capacidad   Como Entero
+	capacidad <- 10
+	Escribir "Bienvenido a la ruta"
+    Escribir "Capacidad maxima: ", capacidad
+	saludo <- capacidad
+FinFuncion
+Funcion bucle <- registrar_bucle
+	Definir pasajeros, capacidad Como Entero
+	pasajeros <- 0
+	capacidad <- ingresar_salud()
+mientras pasajeros < capacidad Hacer
+	    Escribir "Sube un pasajero"
+        pasajeros <- pasajeros + 1
+		Escribir "Pasajeros actuales: ", pasajeros
+		FinMientras
+	bucle <- pasajeros
+FinFuncion
+Funcion mostrar_resumen(pasajeros)
+	Escribir "El vehiculo ha alcanzado su capacidad maxima"
+    Escribir "Total de pasajeros: ", pasajeros
+FinFuncion
+Algoritmo registro_encuesta
+	Definir buclefin Como entero
+	buclefin <- registrar_bucle()
+	mostrar_resumen(buclefin)
+	
+FinAlgoritmo
+

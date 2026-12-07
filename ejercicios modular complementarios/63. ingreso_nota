@@ -1,0 +1,20 @@
+Funcion nota <- ingresar_nota
+    Definir nota Como real
+	escribir " ingresa la nota que registraras"
+	leer nota
+FinFuncion
+Funcion bucle <- registrar_nota
+	repetir 
+		nota <- ingresar_nota
+	Hasta Que nota >=3.5 y nota <= 5.0
+	bucle <- nota
+FinFuncion
+Funcion mostrar_resumen(nota)
+	escribir " la nota que registraste " nota 
+FinFuncion
+Algoritmo ingreso_nota
+    Definir buclefin Como Entero
+	buclefin <- registrar_nota()
+    mostrar_resumen(buclefin)
+FinAlgoritmo
+

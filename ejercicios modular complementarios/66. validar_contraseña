@@ -1,0 +1,24 @@
+Funcion clave<- ingresar_clave
+	definir clave Como Caracter
+	escribir "ingrese la contraseña"
+	leer clave
+FinFuncion
+Funcion bucle <- registrar_clave 
+	definir clave como caracter
+	Repetir
+	clave <- ingresar_clave
+	si Longitud(clave) < 8 entonces 
+		escribir " contraseña demasiado corta intenta , intenta nuevamente" 
+	FinSi
+Hasta Que Longitud(clave) >= 8
+	bucle <- clave
+FinFuncion
+Funcion mostrar_resumen(clave)
+	escribir "contraseña validad"
+FinFuncion
+Algoritmo validar_contraseña
+    Definir buclefin Como caracter
+	buclefin <- registrar_clave()
+    mostrar_resumen(buclefin)
+FinAlgoritmo
+

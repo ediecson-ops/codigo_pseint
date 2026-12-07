@@ -11,5 +11,4 @@ Algoritmo tienda_virtual
 		total <- total + precio 
 	FinPara
 	escribir " el total pagado es " total
-	
 FinAlgoritmo

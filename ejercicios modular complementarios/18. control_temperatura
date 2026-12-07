@@ -1,0 +1,38 @@
+Funcion temperatura <- ingresar_temperatura
+	definir temperatura Como real  
+	escribir " ingresa la temperatura del lugar "
+	leer temperatura 
+FinFuncion
+funcion condicion <-seguir_condicion(temperatura )
+	definir condicion Como Logico
+	Si temperatura >= 18 Y temperatura <= 25 Entonces
+		Escribir "La temperatura esta dentro del rango recomendado."
+		condicion <- Verdadero
+	SiNo
+		Escribir "La temperatura esta fuera del rango recomendado."
+		condicion <- Falso
+	FinSi
+
+FinFuncion
+funcion mensaje <- crear_mensaje( condicion) 
+	definir mensaje Como Caracter
+	si condicion = Verdadero entonces 
+		mensaje <- " TEMPERATURA ESTABLE"
+		condicion <-verdadero
+	sino 
+		mensaje <- " TEMPERATURA ELEVADA "
+		condicion <- Falso
+	FinSi
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje 
+FinFuncion
+Algoritmo control_temperatura
+	definir temperafi Como real
+	definir mensa Como Caracter
+	definir aplicondi Como Logico
+	temperafi<- ingresar_temperatura()
+	aplicondi<- seguir_condicion(temperafi)
+	mensa <- crear_mensaje(aplicondi)
+	mostrar_mensaje(mensa)
+FinAlgoritmo

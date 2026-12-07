@@ -1,0 +1,27 @@
+Funcion  respuesta <- ingresar_respuesta
+	definir respuesta Como Caracter
+	Escribir "Ingrese la respuesta del participante:"
+	Leer respuesta
+FinFuncion
+Funcion bucle <- registrar_bucle
+	definir continuar,respuesta Como Caracter
+	definir contador Como Entero
+	contador <- 0
+	continuar <- "si"
+	Mientras continuar = "si" Hacer
+		respuesta <- ingresar_respuesta()
+		contador <- contador + 1
+		Escribir "Hay otro participante disponible? (si/no)"
+		Leer continuar
+		
+	FinMientras
+	bucle <- contador
+FinFuncion
+Funcion mostrar_resumen(contador)
+	Escribir "El total de respuestas recibidas es: ", contador
+FinFuncion
+Algoritmo registro_encuesta
+	Definir buclefin Como entero
+	buclefin <- registrar_bucle()
+	mostrar_resumen(buclefin)
+FinAlgoritmo

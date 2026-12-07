@@ -1,0 +1,30 @@
+Funcion pendientes <- ingresar_pendientes
+    Definir pendientes Como Entero
+	Escribir "Ingresa la cantidad de respuestas pendientes:"
+    Leer pendientes
+FinFuncion
+Funcion bucle <- registrar_bucle(pendientes)
+    Definir calificacion, contador Como Entero
+	contador <- 0
+	Mientras pendientes > 0 Hacer
+		Escribir "Ingresa la calificacion (de 1 a 5):"
+        Leer calificacion
+		Si calificacion >= 1 Y calificacion <= 5 Entonces
+            contador <- contador + 1
+            pendientes <- pendientes - 1
+        SiNo
+            Escribir "Calificacion no valida. Intenta nuevamente."
+        FinSi
+		FinMientras
+	bucle <- contador
+FinFuncion
+Funcion mostrar_resumen(contador)
+    Escribir "Total de valoraciones recibidas: ", contador
+FinFuncion
+Algoritmo encuesta_satisfacion
+	Definir pendientes, buclefin Como Entero
+	pendientes <- ingresar_pendientes()
+	buclefin <- registrar_bucle(pendientes)
+	mostrar_resumen(buclefin)
+	FinAlgoritmo
+

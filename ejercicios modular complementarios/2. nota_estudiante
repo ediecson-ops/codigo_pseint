@@ -1,0 +1,32 @@
+Funcion nota <- ingresar_nota 
+	definir nota Como Real
+	escribir " ingresa la nota del estudiante"
+	leer nota 
+FinFuncion
+funcion condicion <-seguir_condicion(nota)
+	definir condicion Como Logico
+	si nota >= 3.5 Entonces
+		escribir "estudiante aprobo"
+		condicion <- Verdadero
+	SiNo
+		escribir " estudiante reprobo "
+		condicion <- falso 
+	FinSi
+	FinFuncion
+funcion mensaje <- crear_mensaje(nota) 
+mensaje = "su nota fue: "+ ConvertirATexto(nota )  
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje 
+FinFuncion
+
+Algoritmo nota_estudiante
+	definir notafinal Como Real
+	definir infmensaje Como Caracter
+	definir aplicadesc Como Logico
+	notafinal<- ingresar_nota()
+	aplicadesc<- seguir_condicion(notafinal)
+	infmensaje <- crear_mensaje(notafinal)
+	mostrar_mensaje(infmensaje )
+	
+	FinAlgoritmo

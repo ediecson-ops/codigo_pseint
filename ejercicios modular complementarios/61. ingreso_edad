@@ -1,0 +1,22 @@
+Funcion edad <- ingresar_edad
+    Definir edad Como Entero
+	Escribir "Ingresa la edad del usuario"
+    Leer edad
+FinFuncion
+Funcion bucle <- registrar_edad
+    Definir edad Como Entero
+	Repetir
+        edad <- ingresar_edad()
+    Hasta Que edad >= 18
+	bucle <- edad
+FinFuncion
+Funcion mostrar_resumen(edad)
+    Escribir "La edad cumple con el requisito"
+    Escribir "Edad registrada: ", edad
+FinFuncion
+Algoritmo ingreso_edad
+    Definir buclefin Como Entero
+	buclefin <- registrar_edad()
+    mostrar_resumen(buclefin)
+FinAlgoritmo
+

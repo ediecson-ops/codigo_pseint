@@ -1,0 +1,26 @@
+Funcion suma <- ingresar_ventas
+    Definir venta, suma Como Real
+    Definir i Como Entero
+	suma <- 0
+	Para i <- 1 Hasta 7 Hacer
+        Escribir "Escriba la venta del dia ", i, ":"
+        Leer venta
+		
+        suma <- suma + venta
+    FinPara
+	FinFuncion
+Funcion total <- calcular_total(suma)
+    Definir total Como Real
+    total <- suma
+FinFuncion
+Funcion mostrar_resultado(total)
+    Escribir "La venta total de la semana es: "
+    Escribir total
+FinFuncion
+Algoritmo ventas_semana
+	Definir suma2, total2 Como Real
+	suma2 <- ingresar_ventas()
+	total2 <- calcular_total(suma2)
+	mostrar_resultado(total2)
+FinAlgoritmo
+

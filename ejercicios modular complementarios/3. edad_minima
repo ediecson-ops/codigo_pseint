@@ -1,0 +1,34 @@
+Funcion edad <- ingresar_edad
+	definir edad Como entero
+	escribir " ingresa la nota del estudiante"
+	leer edad 
+FinFuncion
+funcion condicion <-seguir_condicion(edad)
+	definir condicion Como Logico
+	si edad >=18 Entonces
+		escribir " tienes la edad suficiente para crear una cuenta"
+		condicion <- Verdadero
+	SiNo
+		
+		Escribir "desgraciadamente no cumples con el limite de edad minima"
+		escribir "gracias por visitarnos"
+		condicion <- Falso
+	FinSi
+	FinFuncion
+funcion mensaje <- crear_mensaje(edad) 
+mensaje = "su edad es: "+ ConvertirATexto(edad )  
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje 
+FinFuncion
+
+Algoritmo nota_estudiante
+	definir edadfinal Como entero
+	definir infmensaje Como Caracter
+	definir aplicondi Como Logico
+	edadfinal<- ingresar_edad()
+	aplicondi<- seguir_condicion(edadfinal)
+	infmensaje <- crear_mensaje(edadfinal)
+	mostrar_mensaje(infmensaje )
+	
+	FinAlgoritmo

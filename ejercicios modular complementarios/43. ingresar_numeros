@@ -1,0 +1,23 @@
+Funcion nume<- ingresar_nume
+    Definir nume Como Entero
+	escribir " ingresa numeros diferentes a 0 (numero 0 para terminar de ingresar)"
+	leer nume
+FinFuncion
+Funcion contador  <- registrar_contador(nume)
+	definir contador Como Entero
+	contador<-0
+	Mientras nume <>0 hacer 
+		contador <- contador + 1
+		escribir "ingrese otro numero (0 para terminar):"
+		leer nume
+	FinMientras
+FinFuncion
+Funcion mostrar_resumen(contador)
+	escribir "la cantidad de numeros ingresados es : " contador 
+FinFuncion
+Algoritmo ingresar_numeros
+	Definir numefin, contadorfin Como Entero
+	numefin <- ingresar_nume()
+	contador <- registrar_contador(numefin)
+	mostrar_resumen(contador)
+FinAlgoritmo

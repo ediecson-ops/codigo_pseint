@@ -1,0 +1,46 @@
+Funcion nume1 <- ingresar_nume1
+	definir nume1  Como entero
+	escribir " ingresa el primer numero"
+	leer nume1
+FinFuncion
+funcion nume2 <- ingresar_nume2
+	definir nume2 Como Entero
+	escribir "ingresa el segundo numero"
+	leer nume2
+FinFuncion
+funcion condicion <-seguir_condicion(nume1,nume2)
+	definir condicion Como Logico
+	Si num1 > num2 Entonces
+		Escribir "El primer numero es mayor."
+		condicion <- verdadero
+	SiNo
+		Si num2 > num1 Entonces
+			Escribir "El segundo numero es mayor."
+			condicion <- falso 
+		SiNo
+			Escribir "Los dos numeros son iguales."
+			condicion <- Falso
+		FinSi
+	FinSi
+FinFuncion
+funcion mensaje <- crear_mensaje( condicion) 
+	definir mensaje Como Caracter
+	si condicion = Verdadero entonces 
+		mensaje <- " ingreso permitido"
+	sino 
+		mensaje <- " ingreso denegado"
+	FinSi
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje 
+FinFuncion
+Algoritmo comparar_2_numeros
+	definir nume1fi, nume2fi Como entero
+	definir mensa Como Caracter
+	definir aplicondi Como Logico
+	nume1fi<- ingresar_nume1()
+	nume2fi <- ingresar_nume2()
+	aplicondi<- seguir_condicion(nume1fi,nume2fi)
+	mensa <- crear_mensaje(aplicondi)
+	mostrar_mensaje(mensa)
+FinAlgoritmo

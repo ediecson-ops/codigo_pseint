@@ -1,0 +1,26 @@
+Funcion deposito <- ingresar_deposito
+    Definir deposito Como Real
+    Escribir "Ingresa el deposito:"
+    Leer deposito
+FinFuncion
+Funcion saldoacumulado <- registrar_respuesta
+    Definir respuesta Como Caracter
+    Definir deposito, saldoacumulado Como Real
+	saldoacumulado <- 0
+    respuesta <- "si"
+	Mientras respuesta = "si" Hacer
+		deposito <- ingresar_deposito()
+		saldoacumulado <- saldoacumulado + deposito
+		Escribir "Desea continuar ingresando depositos (si/no):"
+        Leer respuesta
+		FinMientras
+	FinFuncion
+Funcion mostrar_resumen(saldoacumulado)
+    Escribir "El saldo acumulado es: ", saldoacumulado
+FinFuncion
+Algoritmo Registro_Depositos
+	Definir saldofin Como Real
+	saldofin <- registrar_respuesta()
+	mostrar_resumen(saldofin)
+	FinAlgoritmo
+

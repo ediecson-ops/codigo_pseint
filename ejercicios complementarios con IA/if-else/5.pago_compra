@@ -16,6 +16,4 @@ Algoritmo Pago_Compra
 			Escribir "Dinero insuficiente."
 			Escribir "Falta: ", diferencia
 		FinSi
-FinProceso
-
 FinAlgoritmo

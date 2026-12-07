@@ -1,0 +1,41 @@
+Funcion total <- ingresar_total
+	definir total   Como real  
+	escribir " ingresa el total de la cuenta "
+	leer total
+FinFuncion
+Funcion saldo<- ingresar_saldo
+	definir saldo Como Real
+	Escribir "ingresa el saldo de la tarjeta "
+	leer saldo
+FinFuncion
+funcion condicion <-seguir_condicion(total,saldo)
+	definir condicion Como Logico
+	Si saldo >= total Entonces
+		Escribir "Saldo suficiente."
+		condicion <- Verdadero
+	SiNo
+		Escribir "Saldo insuficiente."
+		condicion <- Falso
+	FinSi
+FinFuncion
+funcion mensaje <- crear_mensaje( condicion) 
+	definir mensaje Como Caracter
+	si condicion = Verdadero entonces 
+		mensaje <- " pago aprobado"
+	sino 
+		mensaje <- " pago rechazado"
+	FinSi
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje 
+FinFuncion
+Algoritmo pago_tarjeta
+	definir totalfi, saldofi Como real
+	definir mensa Como Caracter
+	definir aplicondi Como Logico
+	totalfi<- ingresar_total()
+	saldofi<- ingresar_saldo()
+	aplicondi<- seguir_condicion(totalfi, saldofi)
+	mensa <- crear_mensaje(aplicondi)
+	mostrar_mensaje(mensa)
+FinAlgoritmo

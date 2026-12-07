@@ -1,0 +1,39 @@
+Funcion unidades<- ingresar_unidades
+	definir unidades Como entero
+	escribir " ingresa las unidades disponibles "
+	leer unidades
+FinFuncion
+funcion minimo <- ingresar_minimo
+	definir minimo Como Entero
+	escribir "ingresa el minimo permitido "
+	leer minimo
+FinFuncion
+funcion condicion <-seguir_condicion(unidades,minimo)
+	definir condicion Como Logico
+	Si unidades < minimo Entonces
+		Escribir "Se requiere reposicion."
+		condicion <- Verdadero
+	SiNo
+		Escribir "Inventario suficiente."
+		condicion <- Falso
+	FinSi
+	FinFuncion
+funcion mensaje <- crear_mensaje(unidades,minimo) 
+mensaje <- "las unidades son: "+ ConvertirATexto(unidades) + "el minimo permitido es " +ConvertirATexto(minimo)
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje 
+FinFuncion
+
+Algoritmo control_inventario
+	definir numefinal Como entero
+	definir minifinal Como Entero
+	definir infmensaje Como Caracter
+	definir aplicacon Como Logico
+	numefinal<- ingresar_unidades()
+	minifinal <-ingresar_minimo()
+	aplicacon<- seguir_condicion(numefinal,minifinal)
+	infmensaje <- crear_mensaje(numefinal,minifinal)
+	mostrar_mensaje(infmensaje )
+	
+	FinAlgoritmo

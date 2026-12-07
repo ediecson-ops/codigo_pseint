@@ -1,0 +1,21 @@
+Funcion kilome <- ingresar_kilometros
+	definir kilome Como entero
+	Escribir "ingresa los kilometros registrados "
+	leer kilome
+FinFuncion
+Funcion bucle <- registrar_kilometros
+	definir kilome Como entero
+	Repetir
+		kilome <- ingresar_kilometros()
+	Hasta Que kilome > 0
+	bucle <- kilome
+FinFuncion
+Funcion mostrar_resumen(kilome)
+	escribir " kilometros registrados"
+	Escribir kilome
+FinFuncion
+Algoritmo kilometraje_vehiculo
+    Definir buclefin Como real
+	buclefin <- registrar_kilometros()
+    mostrar_resumen(buclefin)
+FinAlgoritmo

@@ -1,0 +1,48 @@
+Funcion seleccion <- ingresar_seleccion
+	Definir seleccion Como Entero
+	escribir "BIENVENIDO"
+	Escribir "segun la siguiente lista por favor selecciona la conversion que deseas"
+	escribir "1: USD a COP"
+	Escribir "2: EUR a COP"
+	Escribir "3: CAD a COP"
+	Leer seleccion
+FinFuncion
+funcion condicion <-seguir_condicion(seleccion)
+	definir resultado, conver Como Real
+	Segun seleccion Hacer
+		Caso 1:
+			Escribir "ingrese la cantidad de dolares:"
+			Leer conver
+			resultado <- conver * 3800
+			Escribir " el resultado en cop es :" resultado
+		Caso 2:
+			Escribir "ingrese la cantidad de euros:"
+			leer conver
+			resultado <- conver * 4800
+			Escribir "el resultado en cop es :" resultado
+		Caso 3:
+			Escribir "ingrese la cantidad de dolares canadiences: "
+			leer conver
+			resultado <- conver * 2800
+			Escribir "el resultado en COP es :" resultado
+		De Otro Modo:
+			escribir "error no valido"
+	FinSegun
+	
+FinFuncion
+funcion mensaje <- crear_mensaje( condicion) 
+	definir mensaje Como Caracter
+	mensaje <- "gracias por visitar nuestro institucion educativa  " 
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje 
+FinFuncion
+Algoritmo conversion
+	definir seleccionfin Como entero
+	definir mensa Como Caracter
+	definir aplicondi Como Logico
+	seleccionfin <- ingresar_seleccion()
+	aplicondi<- seguir_condicion(seleccionfin)
+	mensa <- crear_mensaje(aplicondi)
+	mostrar_mensaje(mensa)
+FinAlgoritmo

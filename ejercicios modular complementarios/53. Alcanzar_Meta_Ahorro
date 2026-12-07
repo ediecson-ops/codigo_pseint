@@ -1,0 +1,37 @@
+Funcion meta <- ingresar_meta
+	Definir meta Como Real
+	Escribir "Ingrese la meta de ahorro:"
+    Leer meta
+FinFuncion
+Funcion bucle <- registrar_bucle(meta)
+	Definir aporte ,ahorro Como Real 
+	ahorro <- 0
+	Mientras meta <= 0 Hacer
+        Escribir "La meta debe ser mayor que cero. Ingrese otra meta:"
+        Leer meta
+    FinMientras
+    Mientras ahorro < meta Hacer
+		Escribir "Ingrese el valor del aporte:"
+        Leer aporte
+		Mientras aporte <= 0 Hacer
+            Escribir "El aporte debe ser mayor que cero. Ingrese otro valor:"
+            Leer aporte
+        FinMientras
+		ahorro <- ahorro + aporte
+		Escribir "Ahorro acumulado: $", ahorro
+		FinMientras
+	bucle <- ahorro
+FinFuncion
+Funcion mostrar_resumen(meta, ahorro)
+	definir faltante Como Real
+	faltante <- meta - ahorro
+	Escribir "¡Meta de ahorro alcanzada!"
+    Escribir "Total ahorrado: $", ahorro
+    Escribir "Dinero que falta: $", faltante
+FinFuncion
+Algoritmo Alcanzar_Meta_Ahorro
+	Definir metafin, buclefin Como real
+	metafin <-ingresar_meta()
+	buclefin <- registrar_bucle(metafin)
+	mostrar_resumen(metafin, buclefin)
+FinAlgoritmo

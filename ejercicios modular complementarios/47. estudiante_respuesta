@@ -1,0 +1,26 @@
+Funcion pregunta <- ingresar_pregunta
+	Definir respuesta  Como Entero
+	Escribir "responde la siguiente pregunta "
+	escribir "¿ cuanto es  9x9 ?"
+	leer respuesta
+	pregunta <- respuesta
+FinFuncion
+Funcion respuestatotal <- registrar_respuesta
+	Definir respuesta Como Entero
+	respuesta <- 0
+	Mientras respuesta <> 81 Hacer
+        respuesta <- ingresar_pregunta()
+		Si respuesta <> 81 Entonces
+            Escribir "Respuesta incorrecta, intenta nuevamente"
+        FinSi
+    FinMientras
+	respuestatotal <- respuesta
+FinFuncion
+Funcion mostrar_resumen(respuestatotal)
+   	escribir "correcto felicitaciones "
+FinFuncion
+Algoritmo estudiante_respuesta
+	Definir respuestafin Como entero
+	respuestafin <- registrar_respuesta()
+	mostrar_resumen(respuestafin)
+FinAlgoritmo

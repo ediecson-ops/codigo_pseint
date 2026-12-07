@@ -1,0 +1,23 @@
+Funcion peso <- leer_peso(i)
+    Definir peso Como Real
+	Escribir "Ingresa el peso del paquete ", i
+    Leer peso
+FinFuncion
+Funcion promedio <- procesar_paquetes
+    Definir i Como Entero
+    Definir peso, pesototal, promedio Como Real
+	pesototal <- 0
+	Para i <- 1 Hasta 8 Hacer
+		peso <- leer_peso(i)
+		pesototal <- pesototal + peso
+		FinPara
+	promedio <- pesototal / 8
+FinFuncion
+Funcion mostrar_resultado(promedio)
+    Escribir "El peso promedio de los paquetes es: ", promedio
+FinFuncion
+Algoritmo Bodega
+	Definir resultado Como Real
+	resultado <- procesar_paquetes
+	mostrar_resultado(resultado)
+FinAlgoritmo

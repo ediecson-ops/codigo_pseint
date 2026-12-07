@@ -1,0 +1,38 @@
+Funcion nume <- ingresar_numero
+	definir nume Como entero
+	escribir " ingresa un numero para saber si es positivo o negativo "
+	leer nume 
+FinFuncion
+funcion condicion <-seguir_condicion(nume)
+	definir condicion Como Logico
+	Si nume > 0 Entonces
+		Escribir "El numero es positivo."
+		condicion <- Verdadero
+	SiNo
+		
+		Si nume < 0 Entonces
+			Escribir "El numero es negativo."
+			condi <- Falso
+		SiNo
+			Escribir "El numero es igual a cero."
+			condicion <- Falso
+		FinSi
+	FinSi
+	FinFuncion
+funcion mensaje <- crear_mensaje(nume) 
+mensaje <- "el numero  fue: "+ ConvertirATexto(nume )  
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje 
+FinFuncion
+
+Algoritmo numero_positivonegativo
+	definir numefinal Como Real
+	definir infmensaje Como Caracter
+	definir aplicacon Como Logico
+	numefinal<- ingresar_numero()
+	aplicacon<- seguir_condicion(numefinal)
+	infmensaje <- crear_mensaje(numefinal)
+	mostrar_mensaje(infmensaje )
+	
+	FinAlgoritmo

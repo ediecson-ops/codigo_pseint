@@ -1,12 +1,11 @@
 Algoritmo Positivo_Negativo_Cero
-		Definir numero Como Real
+		Definir nume Como Real
 		
 		Escribir "Ingrese un numero:"
-		Leer numero
+		Leer nume
 		
 		Si numero > 0 Entonces
 			Escribir "El numero es positivo."
-		SiNo
 			Si numero < 0 Entonces
 				Escribir "El numero es negativo."
 			SiNo

@@ -1,0 +1,29 @@
+Funcion pago <- ingresar_pago
+	definir pago Como entero
+	escribir "ingresa el la cantidad que deseas pagar "
+	leer pago
+FinFuncion
+Funcion bucle <- registrar_pago
+	definir saldo , pago  Como Entero
+	escribir " bienvenidos"
+	saldo <- 100000
+	Repetir
+		pago <- ingresar_pago()
+		saldo <- saldo - pago
+		escribir "el saldo disponible es:" saldo
+	Hasta Que saldo <= 0
+FinFuncion
+funcion mensaje <-crear_mensaje(bucle)
+	definir mensaje Como Caracter
+	mensaje <-" gracias por preferirnos"
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje
+FinFuncion
+Algoritmo plataforma_pagos
+    Definir buclefin Como real
+	definir infomensaje Como Caracter
+	buclefin <- registrar_pago()
+	infomensaje <-crear_mensaje(buclefin)
+	mostrar_mensaje(infomensaje)
+FinAlgoritmo

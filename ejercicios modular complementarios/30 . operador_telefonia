@@ -1,0 +1,82 @@
+
+Funcion opci <- menu_telefonia
+    Definir opci Como Caracter
+	Escribir "BIENVENIDOS A TELEFONIA SENA"
+    Escribir "Nuestros planes disponibles son:"
+    Escribir "A. Plan ilimitado con 480 GB para compartir"
+    Escribir "B. Plan de 400 GB con llamadas y mensajes ilimitados"
+    Escribir "C. Plan de 45 GB y 400 minutos"
+    Escribir "Seleccione el plan que desea consultar:"
+    Leer opci
+	FinFuncion
+Funcion descripcion <- informacion_plan(opci)
+    Definir descripcion Como Caracter
+	
+    Segun opci Hacer
+		
+        Caso "A":
+            descripcion <- "Plan ilimitado: navegacion, llamadas y mensajes sin limite. 480 GB para compartir."
+			
+        Caso "B":
+            descripcion <- "Plan de 400 GB de navegacion, llamadas y mensajes ilimitados."
+			
+        Caso "C":
+            descripcion <- "Plan de 45 GB, 400 minutos, mensajes y un elegido ilimitado."
+			
+        De Otro Modo:
+            descripcion <- "La opcion ingresada no corresponde a ningun plan."
+			
+    FinSegun
+	
+FinFuncion
+
+
+Funcion costo <- precio_plan(opci)
+    Definir costo Como Real
+	
+    Segun opci Hacer
+		
+        Caso "A":
+            costo <- 48000
+			
+        Caso "B":
+            costo <- 35000
+			
+        Caso "C":
+            costo <- 25000
+			
+        De Otro Modo:
+            costo <- 0
+			
+    FinSegun
+	FinFuncion
+Funcion confirmacion <- generar_confirmacion(costo)
+    Definir confirmacion Como Caracter
+	Si costo > 0 Entonces
+        confirmacion <- "Gracias por consultar nuestros planes. ¡Esperamos contar contigo!"
+    SiNo
+        confirmacion <- "No se pudo realizar la consulta. Verifica la opcion seleccionada."
+    FinSi
+	
+FinFuncion
+Funcion presentar_resultado(descripcion, costo, confirmacion)
+    Escribir descripcion
+	Si costo > 0 Entonces
+        Escribir "Precio mensual: $", costo
+    FinSi
+    Escribir confirmacion
+	FinFuncion
+Algoritmo operador_telefonia
+	
+    Definir opci2 Como Caracter
+    Definir descripcion Como Caracter
+    Definir confirmacion Como Caracter
+    Definir precio Como Real
+	opci2 <- menu_telefonia()
+	descripcion <- informacion_plan(opci2)
+	precio <- precio_plan(opci2)
+	confirmacion <- generar_confirmacion(precio)
+	presentar_resultado(descripcion,precio , confirmacion)
+	
+FinAlgoritmo
+

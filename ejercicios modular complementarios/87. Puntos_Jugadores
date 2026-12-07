@@ -1,0 +1,24 @@
+Funcion puntos <- leer_puntos(jugador)
+    Definir puntos Como Entero
+	Escribir "Ingrese los puntos anotados por el jugador ", jugador
+    Leer puntos
+FinFuncion
+Funcion mensaje <- armar_mensaje(jugador, puntos)
+    Definir mensaje Como Caracter
+	mensaje <- "El jugador " + ConvertirATexto(jugador) + " anoto: " + ConvertirATexto(puntos) + " puntos"
+FinFuncion
+Funcion mostrar_mensaje(mensaje)
+    Escribir mensaje
+FinFuncion
+Funcion procesar_jugadores
+    Definir i, puntos Como Entero
+    Definir mensaje Como Caracter
+	Para i <- 1 Hasta 5 Hacer
+		puntos <- leer_puntos(i)
+		mensaje <- armar_mensaje(i, puntos)
+		mostrar_mensaje(mensaje)
+		FinPara
+	FinFuncion
+Algoritmo Puntos_Jugadores
+   procesar_jugadores()
+FinAlgoritmo

@@ -1,0 +1,57 @@
+Funcion operacion <- ingresar_operacion
+	Definir operacion Como Caracter
+	Escribir "CALCULADORA"
+	ESCRIBIR "SELECCIONA la operacion matematicas que deseas hacer"
+	ESCRIBIR " A: SUMA "
+	ESCRIBIR " B: RESTA"
+	Escribir " C: MULTIPLICACION"
+	Escribir " D: DIVISION"
+	leer operacion
+FinFuncion
+funcion nume1 <- ingresar_numero1
+	definir nume1 Como real 
+	escribir "ingresa el numero 1"
+	leer nume1
+FinFuncion
+funcion nume2 <- ingresar_numero2
+	definir nume2 Como real
+	Escribir "ingresar el numero 2"
+	leer nume2
+FinFuncion
+funcion condicion <-seguir_condicion(operacion, nume1, nume2)
+	definir resultado Como real
+	segun operacion hacer
+		"A": resultado <- nume1 + nume2
+			Escribir "el resultado de la suma es: " " " resultado
+			
+		"B": resultado <- nume1 - nume2
+			ESCRIBIR "el resultado de la resta es: " " " resultado
+		"C": resultado <- nume1* nume2
+			Escribir "el resultado de la multiplicacion es :" " " resultado
+		"D": resultado <- nume1 / nume2
+			Escribir "el resultado de la division es :" " " resultado
+		De Otro Modo:
+			ESCRIBIR " LA OPERACION QUE DESEAS REALIZAR ES ERRONEA"
+			ESCRIBIR "INTENTALO NUEVA MENTE"
+			
+	FinSegun
+FinFuncion
+funcion mensaje <- crear_mensaje( condicion) 
+	definir mensaje Como Caracter
+	mensaje <- "gracias por usar nuestra calculadora  " 
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje 
+FinFuncion
+Algoritmo calculadora
+	definir operacionfin Como caracter
+	definir nume3 ,nume4 Como Entero
+	definir mensa Como Caracter
+	definir aplicondi Como Logico
+	operacionfin <- ingresar_operacion()
+	nume3 <- ingresar_numero1
+	nume4 <- ingresar_numero2
+	aplicondi<- seguir_condicion(operacionfin, nume3, nume4)
+	mensa <- crear_mensaje(aplicondi)
+	mostrar_mensaje(mensa)
+FinAlgoritmo

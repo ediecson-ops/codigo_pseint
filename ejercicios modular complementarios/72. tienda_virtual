@@ -1,0 +1,34 @@
+funcion producto <- ingresar_producto
+	definir producto Como Caracter
+	escribir "ingresa el producto al carrito"
+	leer producto
+FinFuncion
+funcion precio <- ingresar_precio
+	definir precio Como Real
+	escribir " ingresa el valor del producto"
+	leer precio
+FinFuncion
+funcion bucle <- registro_bucle
+	definir producto, respuesta , lista Como Caracter
+	definir precio , total Como Real
+	total<- 0
+	lista <- " " 
+	respuesta <-" "
+	Repetir
+		producto <- ingresar_producto()
+		precio <- ingresar_precio()
+		lista <- lista + producto + " "
+		total <- total + precio 
+		escribir "desea agregar mas productos"
+		leer respuesta
+	Hasta Que respuesta = "no"
+	mostrar_resumen(lista,total)
+FinFuncion
+funcion mostrar_resumen(lista,total)
+		escribir " productos comprados " lista 
+		escribir " total comprado $" total 
+FinFuncion
+Algoritmo tienda_virtual
+bucle <- registro_bucle()
+FinAlgoritmo
+	

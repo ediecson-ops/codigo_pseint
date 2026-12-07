@@ -1,0 +1,41 @@
+Funcion nombre <- leer_nombre
+    Definir nombre Como Caracter
+	Escribir "Nombre del invitado:"
+    Leer nombre
+FinFuncion
+Funcion edad <- leer_edad
+    Definir edad Como Entero
+	Escribir "Edad del invitado:"
+    Leer edad
+FinFuncion
+Funcion resultado <- verificar_edad(edad)
+    Definir resultado Como Logico
+	Si edad >= 18 Entonces
+        resultado <- Verdadero
+    SiNo
+        resultado <- Falso
+    FinSi
+FinFuncion
+Funcion lista <- procesar_invitados
+	Definir i, edad Como Entero
+    Definir nombre, lista Como Caracter
+	lista <- ""
+	Para i <- 1 Hasta 40 Hacer
+		nombre <- leer_nombre
+		edad <- leer_edad
+		Si verificar_edad(edad) Entonces
+			lista <- lista + nombre + " "
+			Escribir "El invitado es mayor de edad:"
+            Escribir nombre
+			FinSi
+		FinPara
+FinFuncion
+Funcion mostrar_lista(lista)
+	Escribir "Lista de invitados mayores de edad:"
+    Escribir lista
+FinFuncion
+Algoritmo Evento_Asistente
+	Definir resultado Como Caracter
+	resultado <- procesar_invitados
+	mostrar_lista(resultado)
+FinAlgoritmo

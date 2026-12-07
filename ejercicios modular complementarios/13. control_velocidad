@@ -1,0 +1,37 @@
+Funcion velocidad <- ingresar_velocidad
+	definir velocidad   Como real  
+	escribir " ingresa la velocidad registrada "
+	leer velocidad
+FinFuncion
+funcion condicion <-seguir_condicion(velocidad)
+	definir condicion Como Logico
+	Si velocidad <= 60 Entonces
+		Escribir "Velocidad dentro del limite permitido."
+		condicion<- verdadero
+	SiNo
+		Escribir "Velocidad superior al limite permitido."
+		condicion <- Falso
+	FinSi
+FinFuncion
+funcion mensaje <- crear_mensaje( condicion) 
+	definir mensaje Como Caracter
+	si condicion = Verdadero entonces 
+		mensaje <- " velocidad permitida sigue adelante"
+	sino 
+		mensaje <- " velocida superior a la permitida vuelve a intentar "
+	FinSi
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje 
+FinFuncion
+Algoritmo control_velocidad
+	definir velocidadfi Como real
+	definir mensa Como Caracter
+	definir aplicondi Como Logico
+	velocidadfi<- ingresar_velocidad()
+	aplicondi<- seguir_condicion(velocidadfi)
+	mensa <- crear_mensaje(aplicondi)
+	mostrar_mensaje(mensa)
+FinAlgoritmo
+
+

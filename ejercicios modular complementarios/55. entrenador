@@ -1,0 +1,31 @@
+Funcion tiempos <- ingresar_tiempos
+    Definir tiempos Como Real
+	Escribir "Ingresa los tiempos de cada participante:"
+    Leer tiempos
+FinFuncion
+Funcion bucle <- registrar_bucle
+    Definir tiempos, contador Como Real
+    Definir respuesta Como Caracter
+	contador <- 0
+    respuesta <- "si"
+	Mientras respuesta = "si" Hacer
+		
+        tiempos <- ingresar_tiempos()
+		
+        contador <- contador + tiempos
+		
+        Escribir "¿Desea ingresar los tiempos de otro participante? (si/no)"
+        Leer respuesta
+		FinMientras
+	bucle <- contador
+	FinFuncion
+Funcion mostrar_resumen(contador)
+	Escribir "La suma total de los tiempos es: ", contador
+	FinFuncion
+Algoritmo entrenador
+	Definir buclefin Como Real
+	buclefin <- registrar_bucle()
+	mostrar_resumen(buclefin)
+	FinAlgoritmo
+
+

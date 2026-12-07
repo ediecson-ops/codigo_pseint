@@ -1,0 +1,43 @@
+Funcion saldo <- ingresar_saldo
+	definir saldo Como real  
+	escribir " ingresa su saldo disponible "
+	leer saldo
+FinFuncion
+funcion costo <- ingresar_costo
+	definir costo Como Real
+	escribir "ingresa el costo del viaje "
+	leer costo
+FinFuncion
+funcion condicion <-seguir_condicion(saldo, costo )
+	definir adicionales Como Real
+	definir condicion Como Logico
+	Si saldo >= costo Entonces
+		Escribir "Saldo suficiente."
+		condicion <- Verdadero
+	SiNo
+		Escribir "Saldo insuficiente."
+		Escribir "No puede realizar el viaje."
+		condicion <- Falso
+	FinSi	
+FinFuncion
+funcion mensaje <- crear_mensaje( condicion) 
+	definir mensaje Como Caracter
+	si condicion = Verdadero entonces 
+		mensaje <- " puedes realizar el viaje "
+	sino 
+		mensaje <- " no puedes realizar el viaje "
+	FinSi
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje 
+FinFuncion
+Algoritmo pago_transporte
+	definir costofi, saldofi Como real
+	definir mensa Como Caracter
+	definir aplicondi Como Logico
+	costofi <- ingresar_costo()
+	saldofi <-ingresar_saldo
+	aplicondi<- seguir_condicion(costofi,saldofi)
+	mensa <- crear_mensaje(aplicondi)
+	mostrar_mensaje(mensa)
+FinAlgoritmo

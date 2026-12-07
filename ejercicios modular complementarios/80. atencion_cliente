@@ -1,0 +1,27 @@
+Funcion registrar <- ingresar_registrar
+	definir registrar Como Caracter
+	escribir "ingresa la solicitud del cliente "
+	leer registrar 
+FinFuncion
+Funcion bucle <- registrar_cliente
+	definir registrar , respuesta Como Caracter
+	definir cantidad Como Entero
+	escribir "bienvenido "
+	respuesta <- " "
+	cantidad <- 0
+	repetir 
+		registrar <- ingresar_registrar()
+		escribir " ¿hay otro cliente por atender (si / no) ?"
+		leer respuesta 
+		cantidad <- cantidad + 1 
+	Hasta Que respuesta = "no" o respuesta = "NO"
+	bucle<-cantidad
+FinFuncion
+Funcion mostrar_resumen(cantidad)
+	escribir " cantidad de solicitudes registradas " cantidad 
+FinFuncion
+Algoritmo  atencion_cliente 
+    Definir buclefin Como real
+	buclefin <- registrar_cliente()
+	mostrar_resumen(buclefin)
+FinAlgoritmo

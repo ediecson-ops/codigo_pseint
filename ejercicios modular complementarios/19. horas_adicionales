@@ -1,0 +1,37 @@
+Funcion horas <- ingresar_horas
+	definir horas Como real  
+	escribir " ingresa las horas trabajadas  "
+	leer horas
+FinFuncion
+funcion condicion <-seguir_condicion(horas )
+	definir adicionales Como Real
+	definir condicion Como Logico
+	Si horas > 8 Entonces
+		adicionales <- horas - 8
+		Escribir "Horas adicionales: ", adicionales
+		condicion <- Verdadero
+	SiNo
+		Escribir "No tiene horas adicionales."
+		condicion <- Falso
+	FinSi
+FinFuncion
+funcion mensaje <- crear_mensaje( condicion) 
+	definir mensaje Como Caracter
+	si condicion = Verdadero entonces 
+		mensaje <- " se reconocen horas adicionales"
+	sino 
+		mensaje <- " no se reconocen horas adicionales "
+	FinSi
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje 
+FinFuncion
+Algoritmo horas_adicionales
+	definir horasfi Como real
+	definir mensa Como Caracter
+	definir aplicondi Como Logico
+	horasfi<- ingresar_horas()
+	aplicondi<- seguir_condicion(horasfi)
+	mensa <- crear_mensaje(aplicondi)
+	mostrar_mensaje(mensa)
+FinAlgoritmo

@@ -1,0 +1,35 @@
+Funcion vigente <- ingresar_vigente
+	definir vigente   Como logico  
+	escribir " ¿su membresia esta vigente? (verdadero, falso) "
+	leer vigente
+FinFuncion
+funcion condicion <-seguir_condicion(vigente)
+	definir condicion Como Logico
+	Si vigente = Verdadero Entonces
+		Escribir "Membresia vigente."
+    condicion <- Verdadero
+	SiNo
+		Escribir "Membresia vencida."
+	condicion <- Falso
+	FinSi
+FinFuncion
+funcion mensaje <- crear_mensaje( condicion) 
+	definir mensaje Como Caracter
+	si condicion = Verdadero entonces 
+		mensaje <- " ingreso permitido"
+	sino 
+		mensaje <- " ingreso denegado"
+	FinSi
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje 
+FinFuncion
+Algoritmo membresia_gimnacio
+	definir vigenfi Como logico
+	definir mensa Como Caracter
+	definir aplicondi Como Logico
+	vigenfi<- ingresar_vigente()
+	aplicondi<- seguir_condicion(vigenfi)
+	mensa <- crear_mensaje(aplicondi)
+	mostrar_mensaje(mensa)
+FinAlgoritmo

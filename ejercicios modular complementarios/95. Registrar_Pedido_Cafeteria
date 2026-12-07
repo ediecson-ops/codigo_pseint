@@ -1,0 +1,36 @@
+Funcion producto <- leer_producto(i)
+    Definir producto Como Caracter
+	Escribir "Ingrese el nombre del producto ", i
+    Leer producto
+FinFuncion
+Funcion precio <- leer_precio
+    Definir precio Como Real
+	Escribir "Ingrese el precio del producto:"
+    Leer precio
+FinFuncion
+Funcion mensaje <- armar_registro(producto, precio)
+    Definir mensaje Como Caracter
+	mensaje <- "Producto: " + producto + " Precio: $" + ConvertirATexto(precio)
+FinFuncion
+Funcion lista <- procesar_pedido(cantidad)
+	Definir i Como Entero
+    Definir producto, lista, mensaje Como Caracter
+    Definir precio Como Real
+	lista <- ""
+	Para i <- 1 Hasta cantidad Hacer
+		producto <- leer_producto(i)
+		precio <- leer_precio
+		mensaje <- armar_registro(producto, precio)
+		lista <- lista + mensaje + " | "
+     FinPara
+FinFuncion
+Algoritmo Registrar_Pedido_Cafeteria
+	Definir cantidad Como Entero
+    Definir resultado Como Caracter
+	Escribir "Ingrese la cantidad de articulos del pedido:"
+    Leer cantidad
+	resultado <- procesar_pedido(cantidad)
+	Escribir "Registro del pedido:"
+    Escribir resultado
+    Escribir "Registro del pedido finalizado."
+FinAlgoritmo

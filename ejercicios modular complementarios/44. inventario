@@ -1,0 +1,33 @@
+Funcion producto <- ingresar_producto
+    Definir producto Como caracter
+	Escribir "ingresa el producto "
+	leer producto
+FinFuncion
+funcion cantidad <-ingresar_cantidad
+	definir cantidad Como Entero
+	Escribir "ingresa la cantidad de ese producto"
+	leer cantidad 
+FinFuncion
+Funcion total<- registrar_respuesta(producto,cantidad) 
+	Definir respuesta Como Caracter
+	total <- 0
+    respuesta <- "si"
+	Mientras respuesta = "si" Hacer
+		producto <- ingresar_producto()
+        cantidad <- ingresar_cantidad()
+		total <- total + cantidad
+		Escribir "¿Deseas continuar ingresando productos? (si/no)"
+        Leer respuesta
+		FinMientras
+FinFuncion
+Funcion mostrar_resumen(total)
+	escribir " la cantidad de productos ingresados es : " total
+FinFuncion
+Algoritmo inventario
+	definir productofin Como Caracter
+    Definir  cantidadfin, respuestafin Como Entero
+	productofin <- ingresar_producto()
+	cantidadfin <- ingresar_cantidad()
+	respuestafin <- registrar_respuesta(productofin, cantidadfin)
+	mostrar_resumen(respuestafin)
+FinAlgoritmo

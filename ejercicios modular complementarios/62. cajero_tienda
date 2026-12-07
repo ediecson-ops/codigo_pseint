@@ -1,0 +1,27 @@
+Funcion producto <- ingresar_producto
+    Definir producto Como caracter
+	escribir "ingresa el producto a vender "
+	leer producto
+FinFuncion
+Funcion bucle <- registrar_producto
+	definir venta Como Real
+    definir respuesta, producto, acumulador Como Caracter
+	Repetir
+		producto <- ingresar_producto
+		escribir "ingresa el valor del producto"
+		leer venta 
+		escribir "deseas registrar otra venta (si /no )"
+		leer respuesta 
+		acumulador <- acumulador + "producto"+ " " + producto + "valor: "+ " " + ConvertirATexto(venta)
+	Hasta Que respuesta = "no" o respuesta = "NO"
+	bucle <- acumulador
+FinFuncion
+Funcion mostrar_resumen(acumulador)
+  	escribir " productos vendidos :"
+	escribir acumulador 
+FinFuncion
+Algoritmo cajero_tienda
+    Definir buclefin Como caracter
+	buclefin <-registrar_producto ()
+    mostrar_resumen(buclefin)
+FinAlgoritmo

@@ -1,0 +1,21 @@
+Funcion asisten <- leer_asistencia(i)
+    Definir asisten Como Entero
+    Escribir "Ingresa la asistencia del dia ", i
+    Leer asisten
+FinFuncion
+Funcion suma <- procesar_asistencias
+    Definir i, asisten, suma Como Entero
+    suma <- 0
+	Para i <- 1 Hasta 5 Hacer
+        asisten <- leer_asistencia(i)
+        suma <- suma + asisten
+    FinPara
+FinFuncion
+Funcion mostrar_resultado(suma)
+    Escribir "Las asistencias de estos 5 dias son: ", suma
+FinFuncion
+Algoritmo asistencia
+    Definir total Como Entero
+	total <- procesar_asistencias
+    mostrar_resultado(total)
+FinAlgoritmo

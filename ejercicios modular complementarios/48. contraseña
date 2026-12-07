@@ -1,0 +1,31 @@
+Funcion contra <- ingresar_contraseña
+	definir contra Como Entero
+    escribir " BIENVENIDO "
+	Escribir " dijita tu contraseña para poder ingresar"
+	leer contra
+FinFuncion
+Funcion bucle <- registrar_bucle
+	definir contra, contador Como Entero
+	contador <- 0
+	contra <-ingresar_contraseña ()
+	mientras contra <> 1094351679 Hacer
+		contador <- contador + 1
+		
+		escribir " error contraseña no coincide intentalo de nuevo"
+		Si contador = 3 Entonces
+            Escribir "Has digitado 3 veces la contraseña incorrectamente"
+            Escribir "Espera 10 segundos para continuar"
+            contador <- 0
+        FinSi
+		contra <- ingresar_contrasena()
+		FinMientras
+	bucle <- contra
+FinFuncion
+Funcion mostrar_resumen(condicion)
+    escribir "contraseña correcta bienvenido "
+FinFuncion
+Algoritmo contraseña
+	Definir buclefin Como Entero
+	buclefin <- registrar_bucle()
+	mostrar_resumen(buclefin)
+FinAlgoritmo

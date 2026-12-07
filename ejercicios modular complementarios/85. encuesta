@@ -1,0 +1,37 @@
+Funcion respuesta <- leer_respuesta
+    Definir respuesta Como Entero
+    Escribir "Ingrese su respuesta (1, 2 o 3):"
+    Escribir "1: excelente"
+    Escribir "2: bueno"
+    Escribir "3: regular"
+    Leer respuesta
+FinFuncion
+Funcion contar_respuesta(respuesta, excelente, bueno, regular)
+    Si respuesta = 1 Entonces
+        excelente <- excelente + 1
+    FinSi
+    Si respuesta = 2 Entonces
+        bueno <- bueno + 1
+    FinSi
+    Si respuesta = 3 Entonces
+        regular <- regular + 1
+    FinSi
+FinFuncion
+Funcion mostrar_resultados(excelente, bueno, regular)
+    Escribir "Personas que eligieron excelente: ", excelente
+    Escribir "Personas que eligieron bueno: ", bueno
+    Escribir "Personas que eligieron regular: ", regular
+FinFuncion
+Algoritmo encuesta
+    Definir i, respuesta, total Como Entero
+    Definir excelente, bueno, regular Como Entero
+	total <- 50
+    excelente <- 0
+    bueno <- 0
+    regular <- 0
+Para i <- 1 Hasta total Hacer
+        respuesta <- leer_respuesta()
+        contar_respuesta(respuesta, excelente, bueno, regular)
+    FinPara
+	mostrar_resultados(excelente, bueno, regular)
+FinAlgoritmo

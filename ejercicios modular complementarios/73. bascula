@@ -1,0 +1,21 @@
+Funcion peso <- ingresar_peso
+	definir peso Como Real
+	escribir " ingresa el peso  registrado por la bascula "
+	leer peso 
+FinFuncion
+Funcion bucle <- registrar_peso
+	definir peso Como Real
+	repetir 
+		peso <- ingresar_peso()
+	Hasta Que peso >= 40 y peso <= 64
+	bucle <- peso
+FinFuncion
+Funcion mostrar_resumen(peso)
+	escribir " el peso registrado es "
+	Escribir peso 
+FinFuncion
+Algoritmo bascula
+    Definir buclefin Como real
+	buclefin <- registrar_peso()
+    mostrar_resumen(buclefin)
+FinAlgoritmo

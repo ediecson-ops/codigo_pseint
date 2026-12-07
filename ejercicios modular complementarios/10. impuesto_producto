@@ -1,0 +1,42 @@
+Funcion precio<- ingresar_precio
+	definir precio Como real
+	escribir " ingresa el precio del producto"
+	leer precio 
+FinFuncion
+funcion condicion <-seguir_condicion(precio)
+	definir condicion Como Logico
+	definir impuesto, total Como Real
+	Si precio > 100000 Entonces
+		impuesto <- precio * 0.10
+		total <- precio + impuesto
+		Escribir "Aplica impuesto adicional."
+		Escribir "Impuesto: ", impuesto
+		Escribir "Total a pagar: ", total
+		condicion <- Verdadero
+	SiNo
+		Escribir "No aplica impuesto adicional."
+		Escribir "Total a pagar: ", precio
+		condicion <- falso 
+	FinSi
+FinFuncion
+funcion mensaje <- crear_mensaje( condicion) 
+	definir mensaje Como Caracter
+	si condicion = Verdadero entonces 
+		mensaje <- " el producto tiene impuesto adicional"
+	sino 
+		mensaje <- " el producto no tiene impuesto adicional"
+	FinSi
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje 
+FinFuncion
+
+Algoritmo impuesto_producto
+	definir preciof Como real
+	definir mensa Como Caracter
+	definir aplicondi Como Logico
+	preciof<- ingresar_precio()
+	aplicondi<- seguir_condicion(preciof)
+	mensa <- crear_mensaje(aplicondi)
+	mostrar_mensaje(mensa )
+	finalgoritmo 

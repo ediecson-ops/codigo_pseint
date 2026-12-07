@@ -1,0 +1,46 @@
+Funcion compra <- ingresar_compra
+	definir compra Como Real
+	escribir " ingresa el valor de la compra"
+	leer compra 
+FinFuncion
+Funcion dinero <- dinero_recibido
+	definir dinero Como Real
+	escribir "Ingrese el dinero recibido:"
+	leer dinero
+FinFuncion
+funcion condicion <-seguir_condicion(compra, dinero)
+	definir condicion Como Logico
+	definir diferencia Como Real
+	Si dinero >= compra Entonces
+		diferencia <- dinero - compra
+		Escribir "Pago suficiente."
+		Escribir "Su cambio es: ", diferencia
+		condicion <- Verdadero
+	SiNo
+		diferencia <- compra - dinero
+		Escribir "Dinero insuficiente."
+		Escribir "Falta: ", diferencia
+		condicion <- Falso
+	FinSi
+FinFuncion
+funcion mensaje <- crear_mensaje(compra, dinero,condicion) 
+	definir mensaje Como Caracter
+	Si condicion = Verdadero Entonces
+        mensaje <- "Su compra fue: $" + ConvertirATexto(compra) + ". Dinero recibido: $" + ConvertirATexto(dinero) + ". Gracias por su compra."
+    SiNo
+        mensaje <- "No se pudo completar la compra."
+    FinSi
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje 
+FinFuncion
+Algoritmo pago_compra
+	definir preciocom, recidine Como Real
+	definir infmensaje Como Caracter
+	definir seguncon Como Logico
+	preciocom<- ingresar_compra()
+	recidine <-dinero_recibido()
+	seguncon <- seguir_condicion(preciocom, recidine)
+	infmensaje <- crear_mensaje(preciocom,recidine, seguncon)
+	mostrar_mensaje(infmensaje )
+	FinAlgoritmo

@@ -1,0 +1,34 @@
+Funcion espacios <- ingresar_espacios 
+	definir espacios  Como entero
+	escribir " ingresa los espacios de parqueo disponibles"
+	leer espacios
+FinFuncion
+funcion condicion <-seguir_condicion(espacios)
+	definir condicion Como Logico
+	si espacios > 0 entonces 
+		escribir "espacios dispobibles" " " espacios
+		escribir "pueden ingresar"
+		condicion <- Verdadero
+	sino 
+		escribir " no hay espacios disponibles "
+		Escribir "no pueden ingresar"
+		condicion <- Falso
+	FinSi
+FinFuncion
+funcion mensaje <- crear_mensaje(espacios) 
+	mensaje <-"espacios: "+ ConvertirATexto(espacios) 
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje 
+FinFuncion
+
+Algoritmo parqueadero
+	definir  totalespa Como entero
+	definir infmensaje Como Caracter
+	definir aplicacon Como Logico
+	totalespa<- ingresar_espacios()
+	aplican<- seguir_condicion(totalespa)
+	infmensaje <- crear_mensaje(totalespa)
+	mostrar_mensaje(infmensaje )
+	
+	FinAlgoritmo

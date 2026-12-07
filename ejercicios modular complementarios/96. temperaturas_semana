@@ -1,0 +1,23 @@
+Funcion temperatura <- leer_temperatura(i)
+    Definir temperatura Como Real
+	Escribir "Ingresa la temperatura del dia ", i
+    Leer temperatura
+FinFuncion
+Funcion promedio <- procesar_temperaturas
+	Definir i Como Entero
+    Definir temperatura, total, promedio Como Real
+	total <- 0
+	Para i <- 1 Hasta 7 Hacer
+		temperatura <- leer_temperatura(i)
+		total <- total + temperatura
+		FinPara
+	promedio <- total / 7
+FinFuncion
+Funcion mostrar_resultado(promedio)
+	Escribir "La temperatura promedio de la semana es: ", promedio
+FinFuncion
+Algoritmo temperaturas_semana
+	Definir resultado Como Real
+	resultado <- procesar_temperaturas
+	mostrar_resultado(resultado)
+FinAlgoritmo

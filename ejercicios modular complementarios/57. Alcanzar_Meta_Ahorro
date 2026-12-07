@@ -1,0 +1,28 @@
+Funcion gastos <- ingresar_gastos
+	definir gastos como real
+	escribir "ingresa la cantidad que gastastes "
+	leer gastos 
+FinFuncion
+Funcion bucle <- registrar_bucle
+	definir respuesta Como Caracter
+	definir total Como Real
+	total<-0
+	respuesta <- "si"
+	mientras respuesta = "si" Hacer
+		gastos <- ingresar_gastos
+		escribir " deseas ingresar otra cantidad (si / no ) "
+		leer respuesta 
+		total <- total + gastos 
+	FinMientras
+	bucle <- total
+	FinFuncion
+Funcion mostrar_resumen(total)
+	escribir " el total gastado es : " " " total 
+FinFuncion
+
+Algoritmo Alcanzar_Meta_Ahorro
+	Definir  buclefin Como real
+	buclefin <- registrar_bucle()
+	mostrar_resumen(buclefin)
+FinAlgoritmo
+

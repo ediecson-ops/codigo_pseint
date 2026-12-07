@@ -1,0 +1,26 @@
+Funcion  respuesta <- ingresar_respuesta
+	Definir respuesta Como Caracter
+	Escribir "¿Desea registrar un pedido? (si/no)"
+    Leer respuesta
+FinFuncion
+Funcion bucle <- registrar_bucle(respuesta)
+	Definir precio, total Como Real
+	Mientras respuesta = "si" Hacer
+        Escribir "Ingrese el precio del producto:"
+        Leer precio
+        total <- total + precio
+       respuesta <- ingresar_respuesta()
+	FinMientras
+	bucle <- total
+FinFuncion
+Funcion mostrar_resumen(total)
+	Escribir "El total de respuestas recibidas es: ", total
+FinFuncion
+Algoritmo registrar_pedido_cafeteria
+	Definir buclefi Como real
+	definir respuesfin como caracter
+	respuesfin <-ingresar_respuesta
+	buclefin <- registrar_bucle(respuesfin)
+	mostrar_resumen(buclefin)
+FinAlgoritmo
+

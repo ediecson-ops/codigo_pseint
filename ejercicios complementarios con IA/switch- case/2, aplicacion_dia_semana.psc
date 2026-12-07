@@ -8,6 +8,7 @@ Algoritmo aplicacion_dia_semana
 	Escribir "5: viernes "
 	Escribir "6:sabado"
 	Escribir "7: domingo"
+	leer dia
 	segun dia Hacer
 		caso 1: 
 			escribir " el dia de hoy es: lunes "

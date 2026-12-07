@@ -1,0 +1,31 @@
+Funcion producto <- ingresar_producto
+	definir producto Como Caracter
+	escribir "ingresa el producto a vender "
+	leer producto
+FinFuncion
+funcion precio <- ingresar_precio
+	definir precio Como Real
+	Escribir "ingrese el precio del producto"
+	leer precio
+FinFuncion
+Funcion sumatotal <- registrar_respuesta
+	definir respuesta ,producto Como Caracter
+	definir precio, sumatotal como real
+    sumatotal <- 0
+	respuesta <- "si"
+	mientras respuesta= "si" Hacer
+		producto <-ingresar_producto()
+		precio <- ingresar_precio()
+		sumatotal <- sumatotal + precio
+		escribir "deseas continuar ingresando productos si / no"
+		leer respuesta
+	FinMientras
+	FinFuncion
+Funcion mostrar_resumen(sumatotal)
+    Escribir "El saldo acumulado es: ", sumatotal
+FinFuncion
+Algoritmo Registrar_venta
+	Definir saldofin Como Real
+	saldofin <- registrar_respuesta()
+	mostrar_resumen(saldofin)
+FinAlgoritmo

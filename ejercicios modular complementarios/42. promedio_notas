@@ -1,0 +1,38 @@
+Funcion cantidad <- ingresar_cantidad
+    Definir cantidad Como Entero
+	Escribir "ingrese la cantidad de estudiantes "
+	leer cantidad
+FinFuncion
+Funcion contador<- registrar_contador(cantidad) 
+	definir contador Como Entero
+	contador <- 0
+    mientras contador < cantidad Hacer
+		Escribir "ingrese la nota del estudiante", contador + 1, " "
+		leer nota
+		suma <- suma + nota
+		contador <- contador + 1
+		Escribir "Suma de las notas: ", suma
+		Si cantidad > 0 Entonces
+			Escribir "Promedio general: ", suma / cantidad
+			FinSi
+	FinMientras
+FinFuncion
+Funcion condicion <- seguir_condicion(cantidad)
+	definir condicion Como Logico
+    si cantidad > 0 entonces
+		promedio <- suma / cantidad
+		Escribir " cantidad de estudiantes: ", cantidad
+		
+		condicion<- verdadero
+	sino 
+		Escribir  " no hay estudiantes registrados"
+		condicion <- falso
+	FinSi
+FinFuncion
+Algoritmo promedio_notas
+	Definir cantidadfin, contadorfin  Como Entero
+	definir condicionfin Como Logico
+	cantidadfin <- ingresar_cantidad()
+	contadorfin <- registrar_contador (cantidadfin)
+	condicionfin <- seguir_condicion(cantidadfin)
+	FinAlgoritmo

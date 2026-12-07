@@ -1,0 +1,29 @@
+Funcion nombre <- leer_nombre(i)
+    Definir nombre Como Caracter
+	Escribir "Ingresa el nombre del producto ", i
+    Leer nombre
+FinFuncion
+Funcion precio <- leer_precio
+    Definir precio Como Real
+	Escribir "Ingresa el precio del producto"
+    Leer precio
+FinFuncion
+Funcion total <- procesar_compra
+	Definir i Como Entero
+    Definir nombre Como Caracter
+    Definir precio, total Como Real
+	total <- 0
+	Para i <- 1 Hasta 5 Hacer
+		nombre <- leer_nombre(i)
+		precio <- leer_precio
+		total <- total + precio
+		FinPara
+FinFuncion
+Funcion mostrar_total(total)
+	Escribir "El total pagado es: ", total
+FinFuncion
+Algoritmo Tienda_Virtual
+	Definir resultado Como Real
+	resultado <- procesar_compra
+	mostrar_total(resultado)
+FinAlgoritmo

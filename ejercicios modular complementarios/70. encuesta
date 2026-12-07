@@ -1,0 +1,24 @@
+Funcion ingresar<- ingresar_respuesta
+	definir ingresar Como Caracter
+	escribir "registra la respuesta de la encuesta "
+	leer ingresar 
+FinFuncion
+Funcion bucle <- registrar_respuesta 
+	definir ingresar, respuesta como caracter
+	Repetir
+		ingresar<- ingresar_respuesta()
+		respuesta <- "no"
+		escribir "deseas seguir registrando respuestas "
+		leer respuesta 
+		Hasta Que respuesta = "no"
+	
+FinFuncion
+Funcion mostrar_resumen(bucle)
+	escribir "gracias por participar en la encuesta "
+FinFuncion
+Algoritmo encuesta
+    Definir buclefin Como Entero
+	buclefin <- registrar_respuesta()
+    mostrar_resumen(buclefin)
+FinAlgoritmo
+

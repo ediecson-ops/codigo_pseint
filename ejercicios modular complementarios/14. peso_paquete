@@ -1,0 +1,37 @@
+Funcion peso <- ingresar_peso
+	definir peso   Como real  
+	escribir " ingresa el peso  del paquete en kg "
+	leer peso
+FinFuncion
+funcion condicion <-seguir_condicion(velocidad)
+	definir condicion Como Logico
+	Si peso <= 20 Entonces
+		Escribir "El paquete cumple el peso permitido."
+		condicion <- Verdadero
+	SiNo
+		Escribir "El paquete supera el peso maximo."
+		condicion <- Falso
+	FinSi
+FinFuncion
+funcion mensaje <- crear_mensaje( condicion) 
+	definir mensaje Como Caracter
+	si condicion = Verdadero entonces 
+		mensaje <- " el paquete puede ser enviado"
+	sino 
+		mensaje <- " el paquete no puede ser enviado"
+	FinSi
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje 
+FinFuncion
+Algoritmo peso_paquete 
+	definir pesofi Como real
+	definir mensa Como Caracter
+	definir aplicondi Como Logico
+	pesofi<- ingresar_peso()
+	aplicondi<- seguir_condicion(pesofifi)
+	mensa <- crear_mensaje(aplicondi)
+	mostrar_mensaje(mensa)
+FinAlgoritmo
+
+

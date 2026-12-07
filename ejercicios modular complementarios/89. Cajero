@@ -1,0 +1,29 @@
+Funcion producto <- leer_producto
+    Definir producto Como Caracter
+	Escribir "Ingresa el producto que deseas comprar:"
+    Leer producto
+FinFuncion
+Funcion precio <- leer_precio
+    Definir precio Como Real
+	Escribir "Ingresa el precio del producto:"
+    Leer precio
+FinFuncion
+Funcion total <- procesar_ventas
+    Definir i Como Entero
+    Definir producto Como Caracter
+    Definir precio, total Como Real
+	total <- 0
+	Para i <- 1 Hasta 10 Hacer
+		producto <- leer_producto
+		precio <- leer_precio
+		total <- total + precio
+		FinPara
+	FinFuncion
+Funcion mostrar_total(total)
+    Escribir "El total vendido es: ", total
+FinFuncion
+Algoritmo Cajero
+	Definir resultado Como Real
+	resultado <- procesar_ventas
+	mostrar_total(resultado)
+FinAlgoritmo

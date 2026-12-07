@@ -1,0 +1,30 @@
+Funcion personas <- ingresar_personas
+    Definir personas Como Caracter
+	Escribir "Ingresa el nombre de la persona que llego:"
+    Leer personas
+FinFuncion
+Funcion registrar_bucle(lista Por Referencia, conteo Por Referencia)
+    Definir personas, respuesta Como Caracter
+	lista <- ""
+    conteo <- 0
+    respuesta <- "si"
+	Mientras respuesta = "si" Hacer
+		personas <- ingresar_personas()
+		lista <- lista + personas + " "
+        conteo <- conteo + 1
+		Escribir "¿Deseas ingresar otra persona? (si/no)"
+        Leer respuesta
+		FinMientras
+FinFuncion
+Funcion mostrar_resumen(lista, conteo)
+	Escribir "Las personas que llegaron fueron: ", lista
+    Escribir "El numero de personas que llegaron fueron: ", conteo
+	FinFuncion
+Algoritmo coordinar_llegadas
+	Definir lista Como Caracter
+    Definir conteo Como Entero
+	registrar_bucle(lista, conteo)
+	mostrar_resumen(lista, conteo)
+	
+FinAlgoritmo
+

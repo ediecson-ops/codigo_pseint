@@ -1,0 +1,35 @@
+Funcion number <- ingresar_numero
+    Definir number Como Entero
+	Escribir "Digita el numero a recargar:"
+    Leer number
+FinFuncion
+Funcion recarga <- ingresar_recarga
+    Definir recarga Como Entero
+	Escribir "Digita la cantidad a recargar:"
+    Leer recarga
+FinFuncion
+Funcion registrar_recargas(saldo Por Referencia)
+    Definir number, recarga Como Entero
+	Mientras saldo > 0 Hacer
+		number <- ingresar_numero()
+        recarga <- ingresar_recarga()
+		Si recarga > 0 Y recarga <= saldo Entonces
+			saldo <- saldo - recarga
+			Escribir "Recarga realizada con exito"
+            Escribir "Numero recargado: ", number
+            Escribir "Tu saldo restante es: ", saldo
+			SiNo
+			Escribir "La cantidad ingresada no es valida"
+			finSi
+		FinMientras
+FinFuncion
+Funcion mostrar_resumen(saldo)
+    Escribir "El saldo final es: ", saldo
+FinFuncion
+Algoritmo recargas
+	Definir saldo Como Entero
+	saldo <- 100000
+	registrar_recargas(saldo)
+	mostrar_resumen(saldo)
+FinAlgoritmo
+

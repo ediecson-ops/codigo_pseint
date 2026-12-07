@@ -2,6 +2,7 @@ Algoritmo biblioteca
 	Definir libro, respuesta, lista Como Caracter
 	Escribir "bienvenido"
 	respuesta <- " "
+	lista <- ""
 	repetir 
 		Escribir "ingresa  el nombre del libro a registrar "
 		leer libro

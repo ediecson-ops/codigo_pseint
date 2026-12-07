@@ -1,0 +1,25 @@
+Funcion ahorro <- ingresar_ahorro
+	definir ahorro Como Real
+	escribir "ingresa el monto a ahorrar"
+	leer ahorro
+FinFuncion
+Funcion bucle <- registrar_ahorro
+	definir respuesta Como Caracter
+	definir ahorro, total  Como Real
+	repetir 
+		ahorro <- ingresar_ahorro()
+		total <- total + ahorro
+		escribir "¿deseas ingresar otro monto (si/no)?"
+		leer respuesta 
+	Hasta Que respuesta = "no" o respuesta = "No"
+	bucle <- total
+FinFuncion
+Funcion mostrar_resumen(total)
+	escribir " el monto a ahorrar es " total 
+FinFuncion
+Algoritmo aplicacion_ahorro
+    Definir buclefin Como real
+	buclefin <- registrar_ahorro()
+    mostrar_resumen(buclefin)
+FinAlgoritmo
+

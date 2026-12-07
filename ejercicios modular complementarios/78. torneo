@@ -1,0 +1,31 @@
+Funcion punto1 <- ingresar_punto1
+	definir punto1 Como entero
+	Escribir "escribe el resultado del equipo 1"
+	leer punto1
+FinFuncion
+funcion punto2 <- ingresar_punto2
+	definir punto2 Como Entero
+	escribir " ingresa el resultado del equipo 2 " 
+	leer punto2
+FinFuncion
+Funcion bucle <- registrar_puntos
+	definir punto1, punto2  Como Entero
+	definir  respuesta  Como Caracter
+	respuesta <- " "
+	repetir 
+		punto1 <- ingresar_punto1()
+		punto2 <- ingresar_punto2()
+		escribir "¿deseas ingresar otro marcador si / no ?"
+		leer respuesta
+	Hasta Que respuesta = "NO" O respuesta = "no"
+	mostrar_resumen(punto1,punto2)
+FinFuncion
+Funcion mostrar_resumen(punto1,punto2)
+	escribir "el resultado del partido es: "
+	escribir "equipo 1:" " " punto1 " "  "equipo 2: " punto2
+FinFuncion
+Algoritmo torneo
+    Definir buclefin Como real
+	buclefin <- registrar_puntos()
+    
+FinAlgoritmo

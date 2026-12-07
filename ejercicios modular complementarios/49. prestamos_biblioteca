@@ -1,0 +1,26 @@
+Funcion  libro <- ingresar_libro
+	definir libro Como Caracter
+	escribir " ingresa el libro que vas a prestar "
+	leer libro
+FinFuncion
+Funcion bucle <- registrar_bucle
+	definir respuesta, contador Como caracter
+	contador <- " "
+	respuesta <- "si"
+	Mientras respuesta = "si" Hacer
+		libro <- ingresar_libro()
+		contador<- contador + libro + ","
+		escribir " deseas ingresar mas libros (si/no) "
+		leer respuesta
+	FinMientras
+	bucle <- contador
+FinFuncion
+Funcion mostrar_resumen(respuesta)
+escribir " los libros prestados son " " " respuesta
+FinFuncion
+Algoritmo prestamos_biblioteca
+	Definir buclefin Como caracter
+	buclefin <- registrar_bucle()
+	mostrar_resumen(buclefin)
+FinAlgoritmo
+

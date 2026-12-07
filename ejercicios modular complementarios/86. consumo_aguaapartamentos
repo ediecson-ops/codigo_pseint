@@ -1,0 +1,23 @@
+Funcion consumo <- leer_consumo(i)
+    Definir consumo Como Real
+    Escribir "Ingrese el consumo de agua del mes del apartamento ", i, ":"
+    Leer consumo
+FinFuncion
+Funcion nuevo_total <- sumar_consumo(total, consumo)
+    Definir nuevo_total Como Real
+    nuevo_total <- total + consumo
+FinFuncion
+Funcion mostrar_resultado(total)
+    Escribir "El consumo total de agua del edificio es: ", total
+FinFuncion
+Algoritmo consumo_aguaapartamentos
+    Definir consumo2, total2 Como Real
+    Definir i, cantidad Como Entero
+	cantidad <- 12
+    total2 <- 0
+	Para i <- 1 Hasta cantidad Hacer
+        consumo2 <- leer_consumo(i)
+        total2 <- sumar_consumo(total2, consumo2)
+    FinPara
+	mostrar_resultado(total2)
+FinAlgoritmo

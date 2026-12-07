@@ -1,0 +1,39 @@
+Funcion clave <- ingresar_clave
+	definir clave  Como cadena 
+	escribir " ingresa tu clave "
+	leer clave
+FinFuncion
+funcion condicion <-seguir_condicion(clave)
+	definir condicion Como Logico
+	Si clave = "1234" Entonces
+		Escribir "Clave correcta."
+		Escribir "Acceso permitido."
+		condicion <- Verdadero
+	SiNo
+		Escribir "Clave incorrecta."
+		Escribir "Acceso denegado."
+		condicion <- Falso
+	FinSi
+FinFuncion
+funcion mensaje <- crear_mensaje( condicion) 
+	definir mensaje Como Caracter
+	si condicion = Verdadero entonces 
+		mensaje <- " tu clave es correcta "
+	sino 
+		mensaje <- " tu clave es incorrecta "
+	FinSi
+FinFuncion
+funcion mostrar_mensaje (mensaje)
+	escribir mensaje 
+FinFuncion
+Algoritmo validar_clave
+	definir clavefi Como cadena 
+	definir mensa Como Caracter
+	definir aplicondi Como Logico
+	clavefi<- ingresar_clave()
+	aplicondi<- seguir_condicion(clavefi)
+	mensa <- crear_mensaje(aplicondi)
+	mostrar_mensaje(mensa)
+FinAlgoritmo
+
+

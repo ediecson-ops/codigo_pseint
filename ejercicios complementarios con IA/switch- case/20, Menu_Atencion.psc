@@ -1,6 +1,6 @@
 Algoritmo Menu_Atencion
 		
-		Definir opcion Como Entero
+		Definir opcio Como Entero
 		
 		Escribir "     SISTEMA DE ATENCION"
 		Escribir "segun el siguiente menu seleccione el de su interes"
@@ -10,9 +10,9 @@ Algoritmo Menu_Atencion
 		Escribir "4. Departamento de facturacion"
 		Escribir "5. Salir"
 		Escribir "Seleccione una opcion:"
-		Leer opcion
+		Leer opcio
 		
-		Segun opcion Hacer
+		Segun opcio Hacer
 			
 			Caso 1:
 				Escribir "Consulta de informacion general."
