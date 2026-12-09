@@ -1,0 +1,68 @@
+Funcion cantidad <- ingresar_cantidad()
+    Definir cantidad Como Entero
+	Escribir "Ingrese la cantidad de productos:"
+    Leer cantidad
+FinFuncion
+Funcion ingresar_datos(nombre Por Referencia, categoria Por Referencia, precio Por Referencia)
+    Escribir "Ingrese el nombre del producto:"
+    Leer nombre
+	Escribir "Seleccione la categoria:"
+    Escribir "1. Alimentos"
+    Escribir "2. Aseo"
+    Escribir "3. Electronica"
+    Escribir "4. Ropa"
+    Leer categoria
+	Escribir "Ingrese el precio del producto:"
+    Leer precio
+FinFuncion
+Funcion precioFinal <- calcular_descuento(categoria, precio)
+    Definir porcentaje, descuento, precioFinal Como Real
+	Segun categoria Hacer
+        1:
+            porcentaje <- 5
+        2:
+            porcentaje <- 10
+        3:
+            porcentaje <- 15
+        4:
+            porcentaje <- 20
+        De Otro Modo:
+            porcentaje <- 0
+            Escribir "Categoria no valida"
+    FinSegun
+	
+    descuento <- precio * porcentaje / 100
+    precioFinal <- precio - descuento
+FinFuncion
+Funcion mostrar_resultado(nombre, precio, precioFinal)
+    Definir descuento Como Real
+	
+    descuento <- precio - precioFinal
+	
+    Escribir "Nombre: ", nombre
+    Escribir "Precio original: ", precio
+    Escribir "Descuento: ", descuento
+    Escribir "Precio final: ", precioFinal
+FinFuncion
+Algoritmo Registro_Productos
+    Definir cantidad, i, categoria Como Entero
+    Definir nombre Como Caracter
+    Definir precio, precioFinal Como Real
+	Escribir "REGISTRO DE PRODUCTOS"
+	
+    cantidad <- ingresar_cantidad()
+	
+    Para i <- 1 Hasta cantidad Hacer
+		Escribir "PRODUCTO NUMERO: ", i
+		
+        ingresar_datos(nombre, categoria, precio)
+		
+        precioFinal <- calcular_descuento(categoria, precio)
+		
+        mostrar_resultado(nombre, precio, precioFinal)
+		
+    FinPara
+	Escribir "REGISTRO FINALIZADO"
+	
+FinAlgoritmo
+

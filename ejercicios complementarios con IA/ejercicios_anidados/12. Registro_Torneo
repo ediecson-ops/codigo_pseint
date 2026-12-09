@@ -1,11 +1,8 @@
-
-Proceso Registro_Torneo
-	
-    Definir equipo1, equipo2 Como Caracter
+Algoritmo  Registro_Torneo
+	Definir equipo1, equipo2 Como Caracter
     Definir marcador1, marcador2 Como Entero
     Definir cantidad, i Como Entero
-	
-    Escribir "BIENVENIDO AL SISTEMA DEL TORNEO"
+	Escribir "BIENVENIDO AL SISTEMA DEL TORNEO"
     Escribir "Ingrese la cantidad de partidos:"
     Leer cantidad
 	
@@ -36,5 +33,6 @@ Proceso Registro_Torneo
 			FinSi
 		FinPara
   Escribir "REGISTRO DE PARTIDOS FINALIZADO"
-FinProceso
+FinAlgoritmo
+
 

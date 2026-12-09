@@ -1,0 +1,39 @@
+Funcion cantidad <- ingresar_cantidad()
+    Definir cantidad Como Entero
+	Escribir "Ingrese la cantidad de pasajeros:"
+    Leer cantidad
+FinFuncion
+Funcion edad <- ingresar_edad(i)
+    Definir edad Como Entero
+	
+    Escribir "------------------------"
+    Escribir "Pasajero numero: ", i
+    Escribir "Ingrese la edad del pasajero:"
+    Leer edad
+FinFuncion
+Funcion verificar_tarifa(edad)
+    Si edad < 5 O edad > 70 Entonces
+        Escribir "Tiene derecho a TARIFA ESPECIAL"
+    SiNo
+        Escribir "Tiene TARIFA NORMAL"
+    FinSi
+FinFuncion
+Algoritmo Registro_Pasajeros
+    Definir cantidad, i, edad Como Entero
+	
+    Escribir "REGISTRO DE PASAJEROS"
+	
+    cantidad <- ingresar_cantidad()
+	
+    Para i <- 1 Hasta cantidad Hacer
+		
+        edad <- ingresar_edad(i)
+		
+        verificar_tarifa(edad)
+		
+    FinPara
+	
+    Escribir "Registro de pasajeros finalizado."
+	
+FinAlgoritmo
+

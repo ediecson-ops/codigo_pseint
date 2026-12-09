@@ -1,10 +1,8 @@
-
 Algoritmo Tienda_Virtual
 	Definir clientes, productos, i, j, cantidad Como Entero
     Definir nombre, producto Como Caracter
     Definir precio, subtotal,factura , total Como Real
-   
-	total <- 0
+   total <- 0
 	Escribir "Cuantos clientes desea atender?"
     Leer clientes
     Para i <- 1 Hasta clientes Hacer

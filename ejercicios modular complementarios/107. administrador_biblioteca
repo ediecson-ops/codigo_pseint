@@ -1,0 +1,38 @@
+Funcion ingresar_libro(libro Por Referencia)
+    Escribir "Ingrese el nombre del libro:"
+    Leer libro
+FinFuncion
+Funcion verificar_disponibilidad(libro, disponible)
+    Segun disponible Hacer
+        "A":
+            Escribir "El libro: ", libro
+            Escribir "Esta: DISPONIBLE"
+			
+        "B":
+            Escribir "El libro: ", libro
+            Escribir "Esta: NO DISPONIBLE"
+			
+        De Otro Modo:
+            Escribir "Opcion no valida"
+    FinSegun
+FinFuncion
+Funcion respuesta <- preguntar_continuar()
+    Escribir "Desea seguir ingresando libros? (SI/NO)"
+    Leer respuesta
+FinFuncion
+Algoritmo administrador_biblioteca
+    Definir libro, respuesta, disponible Como Caracter
+	Repetir
+        ingresar_libro(libro)
+		
+        Escribir "Disponibilidad"
+        Escribir "A: DISPONIBLE"
+        Escribir "B: NO DISPONIBLE"
+        Leer disponible
+		
+        verificar_disponibilidad(libro, disponible)
+		
+        respuesta <- preguntar_continuar()
+		
+    Hasta Que respuesta = "no" O respuesta = "No" O respuesta = "NO"
+FinAlgoritmo

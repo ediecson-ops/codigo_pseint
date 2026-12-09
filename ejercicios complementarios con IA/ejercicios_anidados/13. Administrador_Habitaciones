@@ -1,5 +1,4 @@
-
-Proceso Administrador_Habitaciones
+Algoritmo  Administrador_Habitaciones
 	Definir cantidad, i Como Entero
     Definir entrada, salida Como Entero
     Definir entradaExistente, salidaExistente Como Entero
@@ -29,5 +28,6 @@ Proceso Administrador_Habitaciones
 			FinSi
 		FinPara
 	Escribir "REVISION DE RESERVAS FINALIZADA"
-	finProceso
+FinAlgoritmo
+
 

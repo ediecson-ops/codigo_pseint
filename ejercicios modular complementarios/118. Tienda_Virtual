@@ -1,0 +1,43 @@
+Funcion subtotal <- CalcularSubtotal(precio, cantidad)
+    Definir subtotal Como Real
+	subtotal <- precio * cantidad
+FinFuncion
+Funcion factura <- RegistrarProductos(productos)
+    Definir factura, precio, subtotal Como Real
+    Definir cantidad, j Como Entero
+    Definir producto Como Caracter
+	factura <- 0
+	Para j <- 1 Hasta productos Hacer
+		Escribir "Ingrese el nombre del producto"
+        Leer producto
+		Escribir "Ingrese el precio del producto"
+        Leer precio
+		Escribir "Ingrese la cantidad"
+        Leer cantidad
+		subtotal <- CalcularSubtotal(precio, cantidad)
+		factura <- factura + subtotal
+		Escribir "Producto: ", producto
+        Escribir "Subtotal: $", subtotal
+	FinPara
+FinFuncion
+Algoritmo Tienda_Virtual
+	Definir clientes, productos, i Como Entero
+    Definir nombre Como Caracter
+    Definir factura, total Como Real
+	total <- 0
+	Escribir "Cuantos clientes desea atender?"
+    Leer clientes
+	Para i <- 1 Hasta clientes Hacer
+		Escribir "Ingrese el nombre del cliente"
+        Leer nombre
+		Escribir "Cuantos productos desea comprar?"
+        Leer productos
+		factura <- RegistrarProductos(productos)
+		Escribir "FACTURA INDIVIDUAL"
+        Escribir "Cliente: ", nombre
+        Escribir "Total a pagar: $", factura
+		total <- total + factura
+		FinPara
+	Escribir "TOTAL GENERAL DE VENTAS"
+    Escribir "$", total
+FinAlgoritmo

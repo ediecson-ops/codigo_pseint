@@ -1,4 +1,3 @@
-
 Algoritmo Evento
 	Definir grupos, integrantes Como Entero
     Definir i, j, edad Como Entero
@@ -32,6 +31,5 @@ Algoritmo Evento
         Escribir "Participantes que cumplen: ", cumplen
         Escribir "Participantes que no cumplen: ", no_cumplen
 		FinPara
-	
 FinAlgoritmo
 

@@ -1,0 +1,36 @@
+Funcion ingresar_producto(producto Por Referencia, precio Por Referencia)
+    Escribir "Ingrese el producto que desea comprar"
+    Leer producto
+	Escribir "Ingrese el precio del producto"
+    Leer precio
+FinFuncion
+Funcion calcular_descuento(total Por Referencia)
+    Si total >= 400000 Entonces
+        total <- total - (total * 0.20)
+        Escribir "La compra recibe un 20% de descuento"
+    Sino
+        Escribir "La compra no puede recibir descuento"
+    FinSi
+FinFuncion
+Funcion respuesta <- preguntar_continuar
+    Escribir "Desea agregar otro producto?"
+    Leer respuesta
+FinFuncion
+Algoritmo procesar_compras
+    Definir precio, total Como Real
+    Definir producto, respuesta Como Caracter
+	total <- 0
+	Escribir "Bienvenido"
+Repetir
+        ingresar_producto(producto, precio)
+		
+        total <- total + precio
+		
+        respuesta <- preguntar_continuar()
+		
+    Hasta Que respuesta = "NO" O respuesta = "no"
+	calcular_descuento(total)
+	Escribir "El total de la compra es:"
+    Escribir "Total: ", total
+	FinAlgoritmo
+

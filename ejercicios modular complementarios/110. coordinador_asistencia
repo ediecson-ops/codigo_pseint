@@ -1,0 +1,52 @@
+Funcion dias <- ingresar_dias()
+    Definir dias Como Entero
+	Escribir "Ingrese los dias programados de asistencia:"
+    Leer dias
+FinFuncion
+Funcion ingresar_datos(nombre Por Referencia, asistencia Por Referencia)
+    Escribir "Ingrese el nombre del estudiante:"
+    Leer nombre
+	Escribir "Ingrese los dias que asistio:"
+    Leer asistencia
+FinFuncion
+Funcion porcentaje <- calcular_porcentaje(asistencia, dias)
+    Definir porcentaje Como Real
+	
+    porcentaje <- (asistencia / dias) * 100
+FinFuncion
+Funcion mostrar_resultado(nombre, porcentaje)
+    Escribir "Estudiante: ", nombre
+    Escribir "Porcentaje de asistencia: ", porcentaje, "%"
+	
+    Si porcentaje >= 80 Entonces
+        Escribir "CUMPLE con la asistencia minima."
+    SiNo
+        Escribir "NO CUMPLE con la asistencia minima."
+    FinSi
+FinFuncion
+Algoritmo coordinador_asistencia
+    Definir nombre Como Caracter
+    Definir asistencia, dias, i Como Entero
+    Definir porcentaje Como Real
+	
+    Escribir "COORDINADOR DE ASISTENCIA"
+	
+    dias <- ingresar_dias()
+	
+    Para i <- 1 Hasta 30 Hacer
+		
+        Escribir "--------------------------"
+        Escribir "Estudiante numero: ", i
+		
+        ingresar_datos(nombre, asistencia)
+		
+        porcentaje <- calcular_porcentaje(asistencia, dias)
+		
+        mostrar_resultado(nombre, porcentaje)
+		
+    FinPara
+	
+    Escribir "REGISTRO DE ASISTENCIA FINALIZADO"
+	
+FinAlgoritmo
+

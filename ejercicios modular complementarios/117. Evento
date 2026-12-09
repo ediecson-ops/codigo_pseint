@@ -1,0 +1,54 @@
+Funcion edad <- IngresarEdad(j)
+    Definir edad Como Entero
+	Repetir
+        Escribir "Ingrese la edad del participante ", j
+        Leer edad
+		
+        Si edad < 0 Entonces
+            Escribir "Edad incorrecta, vuelva a intentarlo"
+        FinSi
+		Hasta Que edad >= 0
+FinFuncion
+Funcion cumple <- ValidarEdad(edad)
+    Definir cumple Como Logico
+	Si edad >= 18 Entonces
+        Escribir "Cumple los requisitos"
+        cumple <- Verdadero
+    SiNo
+        Escribir "No cumple los requisitos"
+        cumple <- Falso
+    FinSi
+FinFuncion
+Algoritmo Evento
+	Definir grupos, integrantes Como Entero
+    Definir i, j, edad Como Entero
+    Definir cumplen, no_cumplen Como Entero
+    Definir cumple Como Logico
+	Escribir "Cuantos grupos participaran en el evento?"
+    Leer grupos
+	Para i <- 1 Hasta grupos Hacer
+		Escribir "Grupo numero ", i
+        Escribir "Cuantos integrantes tiene el grupo?"
+        Leer integrantes
+		cumplen <- 0
+        no_cumplen <- 0
+		Para j <- 1 Hasta integrantes Hacer
+			
+            edad <- IngresarEdad(j)
+			
+            cumple <- ValidarEdad(edad)
+			
+            Si cumple = Verdadero Entonces
+                cumplen <- cumplen + 1
+            SiNo
+                no_cumplen <- no_cumplen + 1
+            FinSi
+		FinPara
+		Escribir "RESULTADOS DEL GRUPO ", i
+        Escribir "Participantes que cumplen: ", cumplen
+        Escribir "Participantes que no cumplen: ", no_cumplen
+		
+    FinPara
+	
+FinAlgoritmo
+

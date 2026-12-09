@@ -1,7 +1,5 @@
-
 Algoritmo  Registro_Pasajeros
-	
-    Definir cantidad, i, edad Como Entero
+	Definir cantidad, i, edad Como Entero
     Escribir "REGISTRO DE PASAJEROS"
     Escribir "Ingrese la cantidad de pasajeros:"
     Leer cantidad

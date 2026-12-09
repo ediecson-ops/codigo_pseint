@@ -1,4 +1,3 @@
-
 algoritmo Plataforma_Pagos
 	Definir saldo, pagos Como Real
     Definir i, cantidad Como Entero

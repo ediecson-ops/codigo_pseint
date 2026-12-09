@@ -1,0 +1,32 @@
+Funcion ingresar_respuesta(respuesta Por Referencia)
+    Escribir "Ingrese la respuesta de la encuesta (V/F)"
+    Leer respuesta
+FinFuncion
+Funcion validar_respuesta(respuesta, contador Por Referencia)
+    Si respuesta = "V" O respuesta = "v" O respuesta = "F" O respuesta = "f" Entonces
+        contador <- contador + 1
+        Escribir "Respuesta registrada correctamente"
+    SiNo
+        Escribir "Error: respuesta no valida"
+    FinSi
+FinFuncion
+Funcion respuesta2 <- preguntar_continuar()
+    Escribir "Deseas seguir registrando respuestas (SI/NO)?"
+    Leer respuesta2
+FinFuncion
+Algoritmo ENCUESTA
+    Definir respuesta, respuesta2 Como Caracter
+    Definir contador Como Entero
+	contador <- 0
+	Repetir
+        ingresar_respuesta(respuesta)
+		
+        validar_respuesta(respuesta, contador)
+		
+        respuesta2 <- preguntar_continuar()
+		
+    Hasta Que respuesta2 = "no" O respuesta2 = "NO"
+	
+    Escribir "Total de respuestas registradas: ", contador
+FinAlgoritmo
+

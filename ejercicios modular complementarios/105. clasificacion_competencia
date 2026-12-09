@@ -1,0 +1,45 @@
+Funcion ingresar_datos(nombre Por Referencia, categoria Por Referencia)
+    Escribir "Ingrese el nombre del atleta:"
+    Leer nombre
+	Escribir "Ingrese su categoria:"
+    Leer categoria
+FinFuncion
+Funcion clasificar_atleta(nombre, categoria)
+    Segun categoria Hacer
+        "A":
+            Escribir "El atleta: ", nombre
+            Escribir "Categoria: Alto desempeno"
+			
+        "B":
+            Escribir "El atleta: ", nombre
+            Escribir "Categoria: Bajo desempeno"
+			
+        "C":
+            Escribir "El atleta: ", nombre
+            Escribir "Categoria: Desempeno mediocre"
+			
+        De Otro Modo:
+            Escribir "Categoria no valida"
+    FinSegun
+FinFuncion
+Funcion respuesta <- preguntar_continuar()
+    Escribir "Deseas ingresar mas atletas?"
+    Leer respuesta
+FinFuncion
+Algoritmo clasificacion_competencia
+    Definir categoria, nombre, respuesta Como Caracter
+	
+    Repetir
+        Escribir "Clasificacion de competencia"
+        Escribir "A. Alto desempeno"
+        Escribir "B. Bajo desempeno"
+        Escribir "C. Desempeno mediocre"
+		
+        ingresar_datos(nombre, categoria)
+		
+        clasificar_atleta(nombre, categoria)
+		
+        respuesta <- preguntar_continuar()
+		
+    Hasta Que respuesta = "no" O respuesta = "NO"
+FinAlgoritmo

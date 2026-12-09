@@ -1,0 +1,46 @@
+Funcion ingresar_datos(tipo Por Referencia, placa Por Referencia, hora Por Referencia)
+    Escribir "1. Moto"
+    Escribir "2. Automovil"
+    Escribir "3. Camioneta"
+    Escribir "Ingrese el tipo de vehiculo"
+    Leer tipo
+	Escribir "Ingrese la placa del vehiculo"
+    Leer placa
+	Escribir "Ingrese las horas que estuvo el vehiculo"
+    Leer hora
+FinFuncion
+Funcion preciofinal <- calcular_precio(tipo, hora)
+    Definir precio, preciofinal Como Real
+	Segun tipo Hacer
+        1:
+            precio <- 1500
+        2:
+            precio <- 2000
+        3:
+            precio <- 2500
+        De Otro Modo:
+            precio <- 0
+    FinSegun
+	preciofinal <- precio * hora
+FinFuncion
+Funcion mostrar_resultado(tipo, placa, preciofinal)
+    Si tipo >= 1 Y tipo <= 3 Entonces
+        Escribir "Vehiculo tipo: ", tipo
+        Escribir "Placa: ", placa
+        Escribir "Precio final: $", preciofinal
+    Sino
+        Escribir "Vehiculo no valido"
+        Escribir "Ingrese nuevamente"
+    FinSi
+FinFuncion
+Algoritmo administrador_parqueadero
+    Definir placa, tipo, hora Como Entero
+    Definir preciofinal Como Real
+	
+    ingresar_datos(tipo, placa, hora)
+	
+    preciofinal <- calcular_precio(tipo, hora)
+	
+    mostrar_resultado(tipo, placa, preciofinal)
+FinAlgoritmo
+

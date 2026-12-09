@@ -1,0 +1,50 @@
+Funcion alerta <- ValidarMedicion(valor, minimo, maximo)
+    Definir alerta Como Entero
+	Si valor < minimo O valor > maximo Entonces
+        Escribir "ALERTA: MEDICION FUERA DE RANGO"
+        alerta <- 1
+    SiNo
+        Escribir "MEDICION NORMAL"
+        alerta <- 0
+    FinSi
+FinFuncion
+Funcion totalAlertas <- RevisarEquipo(cantidadMediciones)
+    Definir medicion, totalAlertas Como Entero
+    Definir valor, minimo, maximo Como Real
+    Definir alerta Como Entero
+	totalAlertas <- 0
+	Para medicion <- 1 Hasta cantidadMediciones Hacer
+		Escribir "MEDICION NUMERO: ", medicion
+		Escribir "Ingrese el valor medido:"
+        Leer valor
+		Escribir "Ingrese el valor minimo permitido:"
+        Leer minimo
+		Escribir "Ingrese el valor maximo permitido:"
+        Leer maximo
+		alerta <- ValidarMedicion(valor, minimo, maximo)
+		totalAlertas <- totalAlertas + alerta
+	FinPara
+FinFuncion
+Algoritmo Control_MantenimientoEquipos
+	Definir cantidadEquipos, cantidadMediciones Como Entero
+    Definir equipo, totalAlertas, alertasEquipo Como Entero
+	totalAlertas <- 0
+	Escribir "CONTROL DE MANTENIMIENTO"
+	Escribir "Ingrese la cantidad de equipos:"
+    Leer cantidadEquipos
+	Escribir "Ingrese la cantidad de mediciones por equipo:"
+    Leer cantidadMediciones
+	Para equipo <- 1 Hasta cantidadEquipos Hacer
+		
+        Escribir "REVISANDO EQUIPO ", equipo
+		
+        alertasEquipo <- RevisarEquipo(cantidadMediciones)
+		
+        totalAlertas <- totalAlertas + alertasEquipo
+		
+    FinPara
+	Escribir "Total de equipos revisados: ", cantidadEquipos
+	Escribir "Total de mediciones realizadas: ", cantidadEquipos * cantidadMediciones
+	Escribir "Total de alertas detectadas: ", totalAlertas
+FinAlgoritmo
+

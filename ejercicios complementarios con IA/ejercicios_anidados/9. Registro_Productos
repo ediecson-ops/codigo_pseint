@@ -1,4 +1,3 @@
-
 algoritmo  Registro_Productos
 	Definir cantidad, i, categoria Como Entero
     Definir nombre Como Caracter

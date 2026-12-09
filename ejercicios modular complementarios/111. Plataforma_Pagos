@@ -1,0 +1,53 @@
+Funcion cantidad <- ingresar_cantidad()
+    Definir cantidad Como Entero
+	Escribir "Cuantas transacciones desea realizar?"
+    Leer cantidad
+FinFuncion
+Funcion ingresar_pago(pagos Por Referencia)
+    Escribir "Ingrese la cantidad que desea transferir:"
+    Leer pagos
+FinFuncion
+Funcion resultado <- validar_pago(pagos, saldo Por Referencia)
+    Definir resultado Como Logico
+	
+    Si pagos <= saldo Y pagos > 0 Entonces
+        saldo <- saldo - pagos
+        resultado <- Verdadero
+    SiNo
+        resultado <- Falso
+    FinSi
+FinFuncion
+Funcion mostrar_resultado(resultado, saldo)
+    Si resultado = Verdadero Entonces
+        Escribir "Transaccion aceptada"
+        Escribir "Nuevo saldo disponible: ", saldo
+    SiNo
+        Escribir "Transaccion rechazada"
+        Escribir "Saldo insuficiente o monto invalido"
+    FinSi
+FinFuncion
+Algoritmo Plataforma_Pagos
+    Definir saldo, pagos Como Real
+    Definir i, cantidad Como Entero
+    Definir resultado Como Logico
+	saldo <- 500000
+	Escribir "Bienvenido a la plataforma de pagos"
+    Escribir "Saldo disponible: ", saldo
+	cantidad <- ingresar_cantidad()
+	Para i <- 1 Hasta cantidad Hacer
+		
+        Escribir "-------------------------"
+        Escribir "Transaccion numero: ", i
+		
+        ingresar_pago(pagos)
+		
+        resultado <- validar_pago(pagos, saldo)
+		
+        mostrar_resultado(resultado, saldo)
+		
+    FinPara
+	
+    Escribir "Saldo final: ", saldo
+	
+FinAlgoritmo
+

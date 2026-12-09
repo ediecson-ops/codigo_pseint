@@ -1,0 +1,56 @@
+Funcion precio <- IngresarProducto(producto)
+    Definir precio Como Real
+	Segun producto Hacer
+        "A":
+            Escribir "CAPUCHINO"
+            Escribir "Ingresa el precio:"
+            Leer precio
+        "B":
+            Escribir "CAFE NEGRO"
+            Escribir "Ingresa el precio:"
+            Leer precio
+        "C":
+            Escribir "EXPRESSO AMERICANO"
+            Escribir "Ingresa el precio:"
+            Leer precio
+        De Otro Modo:
+            Escribir "Error: seleccion erronea"
+            precio <- 0
+    FinSegun
+FinFuncion
+Funcion respuesta <- ContinuarCompra()
+    Definir respuesta Como Caracter
+	Escribir "Deseas agregar otro producto (SI / NO)"
+    Leer respuesta
+FinFuncion
+Algoritmo Cafeteria
+    Definir producto, respuesta, lista Como Caracter
+    Definir precio, total Como Real
+	total <- 0
+    lista <- ""
+	Repetir
+        Escribir "SELECCIONA TU PEDIDO"
+        Escribir "A. CAPUCHINO"
+        Escribir "B. CAFE NEGRO"
+        Escribir "C. EXPRESSO AMERICANO"
+		Leer producto
+		precio <- IngresarProducto(producto)
+		Si precio > 0 Entonces
+            total <- total + precio
+			
+            Segun producto Hacer
+                "A":
+                    lista <- lista + " CAPUCHINO"
+                "B":
+                    lista <- lista + " CAFE NEGRO"
+                "C":
+                    lista <- lista + " EXPRESSO AMERICANO"
+            FinSegun
+        FinSi
+		
+        respuesta <- ContinuarCompra()
+		Hasta Que respuesta = "NO" O respuesta = "no"
+	Escribir "PRODUCTOS COMPRADOS: ", lista
+    Escribir "COMPRA TOTAL: ", total
+	FinAlgoritmo
+

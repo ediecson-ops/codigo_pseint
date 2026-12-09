@@ -1,2 +1,37 @@
+Algoritmo Evaluacion_Aprendices
+	Definir aprendices, calificaciones, i, j Como Entero
+    Definir nota, suma, promedio Como Real
+	Escribir "SISTEMA DE EVALUACION DE APRENDICES"
+	Escribir "Ingrese la cantidad de aprendices:"
+    Leer aprendices
+	Para i <- 1 Hasta aprendices Hacer
+		Escribir "APRENDIZ NUMERO: ", i
+		Escribir "Ingrese la cantidad de calificaciones:"
+        Leer calificaciones
+		suma <- 0
+		Para j <- 1 Hasta calificaciones Hacer
+			
+            Escribir "Ingrese la calificacion numero: ", j
+            Leer nota
+			
+            suma <- suma + nota
+			
+        FinPara
+		
+        promedio <- suma / calificaciones
+		
+        Escribir "PROMEDIO DEL APRENDIZ: ", promedio
+		
+        Si promedio >= 3.0 Entonces
+            Escribir "ESTADO ACADEMICO: APROBADO"
+        SiNo
+            Escribir "ESTADO ACADEMICO: REPROBADO"
+        FinSi
+		
+    FinPara
+	
+    Escribir "EVALUACION FINALIZADA"
+	
+FinAlgoritmo
 
 
